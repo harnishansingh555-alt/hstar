@@ -61,7 +61,7 @@ function chatOrder() {
 const REQUIRE_LOGIN = (process.env.REQUIRE_LOGIN || "true").toLowerCase() !== "false";
 function needUser(req, res) {
   const who = readSession(req);
-  if (REQUIRE_LOGIN && !who) { res.status(401).json({ error: "Please sign in with Google to use hstar." }); return null; }
+  if (REQUIRE_LOGIN && !who) { res.status(401).json({ error: "Please sign in to use hstar." }); return null; }
   return who || { sub: req.ip };
 }
 
@@ -618,7 +618,7 @@ app.get("/api/config", (_req, res) => res.json({ googleClientId: CLIENT_ID || nu
 
 app.get("/api/me", (req, res) => {
   const u = readSession(req);
-  res.json({ user: u ? { name: shownName(u), email: u.email, picture: u.picture } : null });
+  res.json({ user: u ? { name: shownName(u), email: u.email, picture: shownPic(u) } : null });
 });
 
 app.post("/api/auth/google", async (req, res) => {
@@ -629,8 +629,12 @@ app.post("/api/auth/google", async (req, res) => {
     const ticket = await oauth.verifyIdToken({ idToken: credential, audience: CLIENT_ID });
     const p = ticket.getPayload();
     if (!p?.sub || p.email_verified === false) return res.status(401).json({ error: "Your Google email is not verified." });
-    const user = { sub: p.sub, name: p.name || p.email, email: p.email, picture: p.picture || "" };
-    touchProfile(user);
+    const email = normEmail(p.email);
+    // One account per email address: Google and email sign-in both use the id "email:<address>".
+    const user = { sub: "email:" + email, name: p.name || email, email, picture: p.picture || "" };
+    adoptLegacy(p.sub, user.sub);
+    touchProfile(user, "google");
+    rememberGoogle(user);
     res.setHeader("Set-Cookie", `${COOKIE}=${makeSession(user)}; ${cookieFlags(req, SESSION_DAYS * 86400)}`);
     res.json({ user: { name: shownName(user), email: user.email, picture: user.picture } });
   } catch (e) {
@@ -717,9 +721,9 @@ app.post("/api/auth/email/verify", (req, res) => {
   }
   rec.hash = null; // a code works only once
   const user = { sub: "email:" + email, name: email.split("@")[0], email, picture: "" };
-  touchProfile(user);
+  touchProfile(user, "email");
   res.setHeader("Set-Cookie", `${COOKIE}=${makeSession(user)}; ${cookieFlags(req, SESSION_DAYS * 86400)}`);
-  res.json({ user: { name: shownName(user), email: user.email, picture: "" } });
+  res.json({ user: { name: shownName(user), email: user.email, picture: shownPic(user) } });
 });
 
 // ---------- Free API keys ----------
@@ -840,19 +844,48 @@ function saveProfiles() {
     fs.renameSync(PROFILES_FILE + ".tmp", PROFILES_FILE);
   } catch (e) { console.error("Could not save profiles:", e.message); }
 }
-function touchProfile(u) {
-  if (profiles[u.sub]) return;
-  profiles[u.sub] = { joined: new Date().toISOString() };
-  saveProfiles();
+function touchProfile(u, via) {
+  let changed = false;
+  if (!profiles[u.sub]) { profiles[u.sub] = { joined: new Date().toISOString() }; changed = true; }
+  if (via) { const v = profiles[u.sub].via || (profiles[u.sub].via = {}); if (!v[via]) { v[via] = 1; changed = true; } }
+  if (changed) saveProfiles();
+}
+// Google remembers its name and photo, so the same account looks the same after an email sign-in.
+function rememberGoogle(u) {
+  const pr = profiles[u.sub]; if (!pr) return;
+  let ch = false;
+  if (u.picture && pr.picture !== u.picture) { pr.picture = u.picture; ch = true; }
+  if (!pr.name && u.name && u.name !== u.email) { pr.name = String(u.name).slice(0, 60); ch = true; }
+  if (ch) saveProfiles();
+}
+// Accounts made before this change used the Google id. Move their data to the email-based account.
+function adoptLegacy(oldSub, newSub) {
+  if (!oldSub || oldSub === newSub) return;
+  let ch = false;
+  if (profiles[oldSub]) {
+    const o = profiles[oldSub], n = profiles[newSub];
+    if (!n) profiles[newSub] = o;
+    else { if (o.joined && (!n.joined || o.joined < n.joined)) n.joined = o.joined; for (const k of ["name", "picture"]) if (!n[k] && o[k]) n[k] = o[k]; n.via = Object.assign({}, o.via, n.via); }
+    delete profiles[oldSub]; ch = true;
+  }
+  if (ch) saveProfiles();
+  if (apiKeys[oldSub]) { if (!apiKeys[newSub]) apiKeys[newSub] = apiKeys[oldSub]; delete apiKeys[oldSub]; saveApiKeys(); }
 }
 const shownName = (u) => profiles[u.sub]?.name || u.name;
-const methodOf = (u) => (String(u.sub).startsWith("email:") ? "email" : "google");
+const shownPic = (u) => u.picture || profiles[u.sub]?.picture || "";
+const methodOf = (u) => {
+  const v = profiles[u.sub]?.via || {};
+  if (v.google && v.email) return "both";
+  if (v.google) return "google";
+  if (v.email) return "email";
+  return String(u.sub).startsWith("email:") ? "email" : "google";
+};
 
 app.get("/api/profile", (req, res) => {
   const u = readSession(req);
   if (!u) return res.status(401).json({ error: "Please sign in first." });
   touchProfile(u);
-  res.json({ name: shownName(u), email: u.email, picture: u.picture || "", method: methodOf(u), joined: profiles[u.sub].joined, key: keyInfo(apiKeys[u.sub]) });
+  res.json({ name: shownName(u), email: u.email, picture: shownPic(u), method: methodOf(u), joined: profiles[u.sub].joined, key: keyInfo(apiKeys[u.sub]) });
 });
 
 app.post("/api/profile", (req, res) => {
