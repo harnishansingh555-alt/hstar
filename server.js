@@ -127,6 +127,14 @@ app.use((_req, res, next) => {
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
   next();
 });
+// Google may crawl everything, but only the home page "/" (sign-in and chat) may appear in search results.
+// Every other page (settings, privacy, terms, chat, api-key ...) is marked noindex, so Google can read it and leaves it out.
+app.use((req, res, next) => {
+  const p = req.path.toLowerCase();
+  const isPage = p === "/login.html" || p === "/index.html" || p.endsWith(".html") || (!/\.[a-z0-9]+$/.test(p) && p !== "/" && !p.startsWith("/api/"));
+  if (isPage && p !== "/" && !["/chat.html", "/index.html", "/login.html"].includes(p)) res.setHeader("X-Robots-Tag", "noindex, follow");
+  next();
+});
 app.use(express.json({ limit: "12mb" }));
 // "/" has no redirect: signed-in visitors get the chat (index.html), everyone else (and Google) gets the sign-in
 // page (login.html) on "/" itself, so Google always finds the site name and icon on the home page.
