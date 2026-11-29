@@ -90,14 +90,15 @@ footer .credit{margin-top:2px;font-weight:500}
 .legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .lang select optgroup{font-style:normal}
 .lang select{max-width:min(70vw,240px)}
-.logo svg{filter:drop-shadow(0 8px 18px rgba(47,102,240,.18))}
+.logo svg{filter:none}
 .codes input:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--focus)}
 .codes input.bad{border-color:var(--err)}
 .shake{animation:shake .4s}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 
 /* ---- professional polish ---- */
-body{background:radial-gradient(1000px 520px at 50% -10%,rgba(59,118,255,.11),transparent 62%),radial-gradient(760px 420px at 105% 105%,rgba(189,91,59,.08),transparent 60%),var(--bg)}
+body{background:#fff}
+.logo{background:#fff}
 .card{max-width:440px;background:#fff;border:1px solid #E8E5DB;border-radius:26px;padding:38px 34px 32px;box-shadow:0 1px 2px rgba(31,30,29,.05),0 24px 60px -18px rgba(31,30,29,.18);animation:cardin .5s cubic-bezier(.2,.7,.2,1) both}
 @keyframes cardin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 h1{font-size:clamp(26px,5.6vw,32px);letter-spacing:-.018em}
