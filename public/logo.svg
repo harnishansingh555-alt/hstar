@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="64.0 24.2 430.3 430.3" width="512" height="512" role="img" aria-label="HStar">
+  <rect id="hsbg" x="64" y="24.2" width="430.3" height="430.3" fill="#FFFFFF"/>
   <defs>
     <linearGradient id="hsstem" gradientUnits="userSpaceOnUse" x1="150" y1="90" x2="360" y2="420">
       <stop offset="0" stop-color="#8DBBFF"/>
