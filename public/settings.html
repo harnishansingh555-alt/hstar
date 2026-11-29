@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="application-name" content="HSTAR"><meta name="apple-mobile-web-app-title" content="HSTAR">
+<meta property="og:site_name" content="HSTAR">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Settings, Help, Privacy & Terms | HSTAR</title>
+<meta name="description" content="HSTAR account settings, language, features, how to use, FAQ, contact, privacy policy and terms of use.">
+<link rel="canonical" href="https://hstar.chat/settings">
+<meta property="og:title" content="Settings, Help, Privacy & Terms | HSTAR">
+<meta property="og:description" content="HSTAR account settings, language, features, how to use, FAQ, contact, privacy policy and terms of use.">
+<meta property="og:image" content="https://hstar.chat/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:title" content="Settings, Help, Privacy & Terms | HSTAR"><meta name="twitter:description" content="HSTAR account settings, language, features, how to use, FAQ, contact, privacy policy and terms of use."><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hstar.chat/og-image.png">
+<meta name="theme-color" content="#FAF9F5">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Noto+Sans+Gurmukhi:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script>try{if(localStorage.getItem("lang")==="pa")document.documentElement.lang="pa"}catch(e){}</script>
+<script src="/theme-color.js"></script>
+<script src="/theme-toggle.js?v=4"></script>
+<link rel="stylesheet" href="/responsive.css">
+<link rel="stylesheet" href="/theme.css?v=3">
+<link rel="stylesheet" href="/settings.css?v=1">
+<script src="/theme.js?v=3"></script>
+<noscript><style>.panel[hidden]{display:block!important;margin-bottom:18px}</style></noscript>
+</head>
+<body>
+<div class="bar">
+  <a class="brand" href="/"><img src="/logo.svg?v=3" alt="HSTAR" width="34" height="34">HSTAR</a>
+  <div class="tools">
+    <a href="/" class="linkbtn"><span class="en">Open chat</span><span class="pa" lang="pa">ਚੈਟ ਖੋਲ੍ਹੋ</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="pa" aria-pressed="false">ਪੰਜਾਬੀ</button>
+    </div>
+  </div>
+</div>
+
+<div class="shell">
+  <aside class="side" aria-label="Settings">
+    <h1 class="stitle"><span class="en">Settings</span><span class="pa" lang="pa">ਸੈਟਿੰਗਾਂ</span></h1>
+    <nav class="tabs" id="tabs">
+    <div class="grp"><span class="en">Your account</span><span class="pa" lang="pa">ਤੁਹਾਡਾ ਖਾਤਾ</span></div>
+    <a href="#account" data-go="account"><span class="ico" aria-hidden="true">👤</span><span class="en">Account</span><span class="pa" lang="pa">ਖਾਤਾ</span></a>
+    <a href="#general" data-go="general"><span class="ico" aria-hidden="true">⚙️</span><span class="en">General</span><span class="pa" lang="pa">ਆਮ</span></a>
+    <a href="#apikey" data-go="apikey"><span class="ico" aria-hidden="true">🔑</span><span class="en">API key</span><span class="pa" lang="pa">API ਕੁੰਜੀ</span></a>
+    <div class="grp"><span class="en">Learn</span><span class="pa" lang="pa">ਜਾਣੋ</span></div>
+    <a href="#features" data-go="features"><span class="ico" aria-hidden="true">✨</span><span class="en">Features</span><span class="pa" lang="pa">ਖ਼ੂਬੀਆਂ</span></a>
+    <a href="#help" data-go="help"><span class="ico" aria-hidden="true">📖</span><span class="en">How to use</span><span class="pa" lang="pa">ਵਰਤੋਂ ਗਾਈਡ</span></a>
+    <a href="#faq" data-go="faq"><span class="ico" aria-hidden="true">❓</span><span class="en">FAQ</span><span class="pa" lang="pa">ਸਵਾਲ</span></a>
+    <a href="#about" data-go="about"><span class="ico" aria-hidden="true">ℹ️</span><span class="en">About</span><span class="pa" lang="pa">ਸਾਡੇ ਬਾਰੇ</span></a>
+    <a href="#contact" data-go="contact"><span class="ico" aria-hidden="true">📬</span><span class="en">Contact</span><span class="pa" lang="pa">ਸੰਪਰਕ</span></a>
+    <div class="grp"><span class="en">Legal</span><span class="pa" lang="pa">ਕਾਨੂੰਨੀ</span></div>
+    <a href="#privacy" data-go="privacy"><span class="ico" aria-hidden="true">🔒</span><span class="en">Privacy policy</span><span class="pa" lang="pa">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</span></a>
+    <a href="#terms" data-go="terms"><span class="ico" aria-hidden="true">📄</span><span class="en">Terms of use</span><span class="pa" lang="pa">ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ</span></a>
+    </nav>
+  </aside>
+  <main>
+<section class="panel" id="p-account" data-panel="account" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Account</span><span class="pa" lang="pa">ਖਾਤਾ</span></h2><p class="psub"><span class="en">Your profile, your name and signing out.</span><span class="pa" lang="pa">ਤੁਹਾਡੀ ਪ੍ਰੋਫ਼ਾਈਲ, ਤੁਹਾਡਾ ਨਾਮ ਅਤੇ ਸਾਈਨ ਆਊਟ।</span></p></header>
+<div class="signin" data-signedout hidden><p><span class="en">Sign in to use this part of Settings.</span><span class="pa" lang="pa">ਸੈਟਿੰਗਾਂ ਦਾ ਇਹ ਹਿੱਸਾ ਵਰਤਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ।</span></p><a class="cta light" href="login.html?next=settings.html"><span class="en">Sign in</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ</span></a></div>
+<div data-signedin hidden>
+  <div class="head"><span id="av"></span><div><div class="nm" id="nm"></div><div class="em" id="em"></div></div></div>
+  <dl class="rows">
+    <dt><span class="en">Signed in with</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ ਦਾ ਢੰਗ</span></dt><dd id="method"></dd>
+    <dt><span class="en">Member since</span><span class="pa" lang="pa">ਮੈਂਬਰ ਬਣਿਆ</span></dt><dd id="joined"></dd>
+  </dl>
+  <div class="sec">
+    <h3><span class="en">Your name</span><span class="pa" lang="pa">ਤੁਹਾਡਾ ਨਾਮ</span></h3>
+    <label for="name"><span class="en">Name shown in hstar</span><span class="pa" lang="pa">hstar ਵਿੱਚ ਦਿਖਾਇਆ ਜਾਣ ਵਾਲਾ ਨਾਮ</span></label>
+    <div class="line"><input class="f" id="name" maxlength="60" autocomplete="name"><button class="cta light" id="saveName" type="button"><span class="en">Save</span><span class="pa" lang="pa">ਸੰਭਾਲੋ</span></button></div>
+    <div class="msg ok" id="nameOk" hidden></div><div class="msg err" id="nameErr" hidden></div>
+  </div>
+  <div class="sec">
+    <h3><span class="en">Sign out</span><span class="pa" lang="pa">ਸਾਈਨ ਆਊਟ</span></h3>
+    <button class="cta ghost" id="out" type="button"><span class="en">Sign out</span><span class="pa" lang="pa">ਸਾਈਨ ਆਊਟ</span></button>
+  </div>
+  <div class="sec danger">
+    <h3><span class="en">Delete my data</span><span class="pa" lang="pa">ਮੇਰਾ ਡੇਟਾ ਮਿਟਾਓ</span></h3>
+    <p class="hint"><span class="en">This removes your saved name and API key from our server and signs you out. Your chats are stored in your own browser, not on our server.</span><span class="pa" lang="pa">ਇਹ ਸਾਡੇ ਸਰਵਰ ਤੋਂ ਤੁਹਾਡਾ ਸੰਭਾਲਿਆ ਨਾਮ ਅਤੇ API ਕੁੰਜੀ ਹਟਾ ਦੇਵੇਗਾ ਅਤੇ ਤੁਹਾਨੂੰ ਸਾਈਨ ਆਊਟ ਕਰ ਦੇਵੇਗਾ। ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਤੁਹਾਡੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਹਨ, ਸਾਡੇ ਸਰਵਰ ਉੱਤੇ ਨਹੀਂ।</span></p>
+    <button class="cta red" id="del" type="button"><span class="en">Delete my data</span><span class="pa" lang="pa">ਮੇਰਾ ਡੇਟਾ ਮਿਟਾਓ</span></button>
+    <div class="msg err" id="delErr" hidden></div>
+  </div>
+</div>
+</section>
+
+<section class="panel" id="p-general" data-panel="general" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">General</span><span class="pa" lang="pa">ਆਮ</span></h2><p class="psub"><span class="en">Language, color and theme. Saved on this device.</span><span class="pa" lang="pa">ਭਾਸ਼ਾ, ਰੰਗ ਅਤੇ ਥੀਮ। ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।</span></p></header>
+<div class="set"><span class="l"><span class="en">Language</span><span class="pa" lang="pa">ਭਾਸ਼ਾ</span></span>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="pa" aria-pressed="false">ਪੰਜਾਬੀ</button></div></div>
+<div class="set"><span class="l"><svg class="coli" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0 0 19c1.4 0 2.2-.9 2.2-2 0-.6-.2-1-.5-1.4-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17a4.5 4.5 0 0 0 4.5-4.5C21.5 6 17.2 2.5 12 2.5z" fill="var(--a1)"/><circle cx="7.6" cy="11.2" r="1.6" fill="#fff"/><circle cx="10.6" cy="7.2" r="1.6" fill="var(--a2)"/><circle cx="15.4" cy="7.4" r="1.6" fill="#fff"/><circle cx="17.6" cy="11" r="1.6" fill="var(--a2)"/></svg><span class="en">Color</span><span class="pa" lang="pa">ਰੰਗ</span></span>
+  <div class="swatches" id="swBox" role="group" aria-label="Color"></div></div>
+<div class="set"><span class="l"><span class="en">Theme</span><span class="pa" lang="pa">ਥੀਮ</span></span>
+  <div class="seg" role="group" aria-label="Theme" id="themeBox"><button type="button" data-theme-set="light" aria-pressed="true"><span class="en">Light</span><span class="pa" lang="pa">ਹਲਕਾ</span></button><button type="button" data-theme-set="dark" aria-pressed="false"><span class="en">Dark</span><span class="pa" lang="pa">ਗੂੜ੍ਹਾ</span></button></div></div>
+</section>
+
+<section class="panel" id="p-apikey" data-panel="apikey" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Free API key</span><span class="pa" lang="pa">ਮੁਫ਼ਤ API ਕੁੰਜੀ</span></h2><p class="psub"><span class="en">Use hstar from your own apps and websites, for free.</span><span class="pa" lang="pa">ਆਪਣੀਆਂ ਐਪਾਂ ਅਤੇ ਵੈੱਬਸਾਈਟਾਂ ਵਿੱਚ hstar ਮੁਫ਼ਤ ਵਰਤੋ।</span></p></header>
+<div class="signin" data-signedout hidden><p><span class="en">Sign in to use this part of Settings.</span><span class="pa" lang="pa">ਸੈਟਿੰਗਾਂ ਦਾ ਇਹ ਹਿੱਸਾ ਵਰਤਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ।</span></p><a class="cta light" href="login.html?next=settings.html"><span class="en">Sign in</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ</span></a></div>
+<div data-signedin hidden>
+  <div id="keyInfo"></div>
+  <p class="actions"><a class="cta ghost" href="api-key.html"><span class="en">Manage my API key</span><span class="pa" lang="pa">ਮੇਰੀ API ਕੁੰਜੀ ਸੰਭਾਲੋ</span></a></p>
+</div>
+</section>
+
+<section class="panel info" id="p-features" data-panel="features" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Features</span><span class="pa" lang="pa">ਖ਼ੂਬੀਆਂ</span></h2><p class="psub"><span class="en">Everything hstar can do for you.</span><span class="pa" lang="pa">hstar ਤੁਹਾਡੇ ਲਈ ਕੀ ਕੁਝ ਕਰ ਸਕਦਾ ਹੈ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><div class="cards"><div class="card"><span class="ic" aria-hidden="true">💬</span><h3><span class="en">Chat in many languages</span><span class="pa" lang="pa">ਕਈ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਗੱਲਬਾਤ</span></h3><p><span class="en">Ask in either language. hstar answers in the language you used.</span><span class="pa" lang="pa">ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪੁੱਛੋ। hstar ਉਸੇ ਭਾਸ਼ਾ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਪੁੱਛਿਆ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">⌨️</span><h3><span class="en">Roman letters in, Gurmukhi out</span><span class="pa" lang="pa">ਰੋਮਨ ਵਿੱਚ ਲਿਖੋ, ਗੁਰਮੁਖੀ ਵਿੱਚ ਪੜ੍ਹੋ</span></h3><p><span class="en">No special keyboard? Type “ki haal hai” and the answer comes back in Gurmukhi.</span><span class="pa" lang="pa">ਖ਼ਾਸ ਕੀਬੋਰਡ ਨਹੀਂ? “ki haal hai” ਲਿਖੋ ਤੇ ਜਵਾਬ ਗੁਰਮੁਖੀ ਵਿੱਚ ਆਵੇਗਾ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">⚡</span><h3><span class="en">Fast answers that stream in</span><span class="pa" lang="pa">ਤੇਜ਼ ਜਵਾਬ, ਸ਼ਬਦ-ਦਰ-ਸ਼ਬਦ</span></h3><p><span class="en">Words appear as they are written, so you start reading in a moment instead of waiting for the full answer.</span><span class="pa" lang="pa">ਸ਼ਬਦ ਲਿਖੇ ਜਾਣ ਦੇ ਨਾਲ ਹੀ ਦਿਸਦੇ ਹਨ, ਇਸ ਲਈ ਪੂਰੇ ਜਵਾਬ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਨੀ ਪੈਂਦੀ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🎙️</span><h3><span class="en">Voice input</span><span class="pa" lang="pa">ਆਵਾਜ਼ ਨਾਲ ਪੁੱਛੋ</span></h3><p><span class="en">Tap Speak and say your question. Works best in Chrome or Edge.</span><span class="pa" lang="pa">ਬੋਲੋ ਬਟਨ ਦਬਾਓ ਤੇ ਆਪਣਾ ਸਵਾਲ ਬੋਲੋ। Chrome ਜਾਂ Edge ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਚੱਲਦਾ ਹੈ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🔊</span><h3><span class="en">Voice replies</span><span class="pa" lang="pa">ਆਵਾਜ਼ ਵਿੱਚ ਜਵਾਬ</span></h3><p><span class="en">Turn on Voice replies and answers are read aloud. Some languages need a matching voice on your device.</span><span class="pa" lang="pa">ਆਵਾਜ਼ ਵਾਲੇ ਜਵਾਬ ਚਾਲੂ ਕਰੋ ਤੇ ਜਵਾਬ ਉੱਚੀ ਪੜ੍ਹੇ ਜਾਣਗੇ। ਕਈ ਭਾਸ਼ਾਵਾਂ ਲਈ ਡਿਵਾਈਸ ਵਿੱਚ ਭਾਸ਼ਾ ਦੀ ਆਵਾਜ਼ ਚਾਹੀਦੀ ਹੈ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🎨</span><h3><span class="en">Image creation</span><span class="pa" lang="pa">ਤਸਵੀਰਾਂ ਬਣਾਓ</span></h3><p><span class="en">Type /image and describe a picture, for example “/image a wheat field at sunrise”. Download it with one tap.</span><span class="pa" lang="pa">/image ਲਿਖ ਕੇ ਤਸਵੀਰ ਦਾ ਵੇਰਵਾ ਦਿਓ, ਜਿਵੇਂ “/image a wheat field at sunrise”। ਇੱਕ ਟੈਪ ਨਾਲ ਡਾਊਨਲੋਡ ਕਰੋ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🗣️</span><h3><span class="en">Live voice mode</span><span class="pa" lang="pa">ਲਾਈਵ ਆਵਾਜ਼ ਮੋਡ</span></h3><p><span class="en">Have a back-and-forth spoken conversation. It listens, answers, speaks, and listens again.</span><span class="pa" lang="pa">ਬੋਲ ਕੇ ਗੱਲਬਾਤ ਕਰੋ। ਇਹ ਸੁਣਦਾ ਹੈ, ਜਵਾਬ ਦਿੰਦਾ ਹੈ, ਬੋਲਦਾ ਹੈ ਤੇ ਫਿਰ ਸੁਣਦਾ ਹੈ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🔐</span><h3><span class="en">Sign in with Google</span><span class="pa" lang="pa">Google ਨਾਲ ਸਾਈਨ ਇਨ</span></h3><p><span class="en">One tap and no new password. Your chats stay in your own browser.</span><span class="pa" lang="pa">ਇੱਕ ਟੈਪ, ਨਵਾਂ ਪਾਸਵਰਡ ਨਹੀਂ। ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਤੁਹਾਡੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।</span></p></div></div><p class="morelinks"><a class="cta" href="image.html">🎨 <span class="en">Image creation</span><span class="pa" lang="pa">ਤਸਵੀਰਾਂ ਬਣਾਓ</span></a> <a class="cta" href="live.html">🗣️ <span class="en">Live voice</span><span class="pa" lang="pa">ਲਾਈਵ ਆਵਾਜ਼</span></a></p></div></section><section class="block "><div class="wrap"><div class="cta-band"><p><span class="en">See it for yourself.</span><span class="pa" lang="pa">ਆਪ ਅਜ਼ਮਾ ਕੇ ਵੇਖੋ।</span></p><a class="cta light" href="/"><span class="en">Start chatting</span><span class="pa" lang="pa">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</span></a></div></div></section>
+<section class="block subhead"><div class="wrap"><h2 class="title"><span class="en">About image creation</span><span class="pa" lang="pa">ਤਸਵੀਰਾਂ ਬਣਾਉਣ ਬਾਰੇ</span></h2><p class="lead"><span class="en">How it works, tips and example ideas.</span><span class="pa" lang="pa">ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ, ਸੁਝਾਅ ਤੇ ਮਿਸਾਲਾਂ।</span></p></div></section>
+<section class="block"><div class="wrap"><h2 class="title"><span class="en">How it works</span><span class="pa" lang="pa">ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ</span></h2><div class="cards"><div class="card"><span class="ic" aria-hidden="true">⌨️</span><h3><span class="en">Type /image</span><span class="pa" lang="pa">/image ਲਿਖੋ</span></h3><p><span class="en">In the chat, type /image and then describe the picture, for example “/image a wheat field at sunrise”.</span><span class="pa" lang="pa">ਚੈਟ ਵਿੱਚ /image ਲਿਖੋ ਤੇ ਫਿਰ ਤਸਵੀਰ ਦਾ ਵੇਰਵਾ, ਜਿਵੇਂ “/image a wheat field at sunrise”।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🌐</span><h3><span class="en">any language</span><span class="pa" lang="pa">ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ</span></h3><p><span class="en">You can describe the picture in either language. Other languages are translated to English first, because picture models understand English best.</span><span class="pa" lang="pa">ਵੇਰਵਾ ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਦਿਓ। ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਪਹਿਲਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਬਦਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਕਿਉਂਕਿ ਤਸਵੀਰ ਵਾਲੇ ਮਾਡਲ ਅੰਗਰੇਜ਼ੀ ਬਿਹਤਰ ਸਮਝਦੇ ਹਨ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">⏳</span><h3><span class="en">Wait a little</span><span class="pa" lang="pa">ਥੋੜ੍ਹਾ ਇੰਤਜ਼ਾਰ ਕਰੋ</span></h3><p><span class="en">Pictures are made by AI Horde, a free community service. It can take from under a minute to a few minutes.</span><span class="pa" lang="pa">ਤਸਵੀਰਾਂ AI Horde ਬਣਾਉਂਦਾ ਹੈ, ਜੋ ਇੱਕ ਮੁਫ਼ਤ ਭਾਈਚਾਰਕ ਸੇਵਾ ਹੈ। ਇਸ ਵਿੱਚ ਇੱਕ ਮਿੰਟ ਤੋਂ ਕੁਝ ਮਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">⬇️</span><h3><span class="en">Download</span><span class="pa" lang="pa">ਡਾਊਨਲੋਡ</span></h3><p><span class="en">When the picture appears, use the Download link under it to save it.</span><span class="pa" lang="pa">ਤਸਵੀਰ ਆਉਣ ’ਤੇ ਉਸ ਦੇ ਹੇਠਲੇ ਡਾਊਨਲੋਡ ਲਿੰਕ ਨਾਲ ਸੰਭਾਲ ਲਓ।</span></p></div></div></div></section>
+<section class="block alt"><div class="wrap"><h2 class="title"><span class="en">Tips for better pictures</span><span class="pa" lang="pa">ਚੰਗੀਆਂ ਤਸਵੀਰਾਂ ਲਈ ਸੁਝਾਅ</span></h2><div class="cards"><div class="card"><span class="ic" aria-hidden="true">🎯</span><h3><span class="en">Be specific</span><span class="pa" lang="pa">ਸਾਫ਼ ਦੱਸੋ</span></h3><p><span class="en">Name the subject, place, time of day and colours instead of one or two words.</span><span class="pa" lang="pa">ਇੱਕ-ਦੋ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਵਿਸ਼ਾ, ਥਾਂ, ਸਮਾਂ ਤੇ ਰੰਗ ਦੱਸੋ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🖌️</span><h3><span class="en">Choose a style</span><span class="pa" lang="pa">ਢੰਗ ਚੁਣੋ</span></h3><p><span class="en">Add words such as watercolour, oil painting, cartoon or photo-like.</span><span class="pa" lang="pa">ਵਾਟਰ ਕਲਰ, ਤੇਲ ਚਿੱਤਰ, ਕਾਰਟੂਨ ਜਾਂ ਫ਼ੋਟੋ ਵਰਗਾ ਵਰਗੇ ਸ਼ਬਦ ਜੋੜੋ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🔁</span><h3><span class="en">Try again</span><span class="pa" lang="pa">ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</span></h3><p><span class="en">If the result is not right, change a few words and ask again. Each try gives a new picture.</span><span class="pa" lang="pa">ਜੇ ਨਤੀਜਾ ਠੀਕ ਨਾ ਲੱਗੇ ਤਾਂ ਕੁਝ ਸ਼ਬਦ ਬਦਲ ਕੇ ਦੁਬਾਰਾ ਮੰਗੋ। ਹਰ ਵਾਰ ਨਵੀਂ ਤਸਵੀਰ ਬਣਦੀ ਹੈ।</span></p></div></div></div></section>
+<section class="block"><div class="wrap"><h2 class="title"><span class="en">Example ideas</span><span class="pa" lang="pa">ਮਿਸਾਲਾਂ</span></h2><div class="cards"><div class="card"><span class="ic" aria-hidden="true">🌾</span><h3><span class="en">/image a wheat field at sunrise, watercolour</span><span class="pa" lang="pa">/image ਸਵੇਰ ਦੇ ਸੂਰਜ ਵਿੱਚ ਕਣਕ ਦਾ ਖੇਤ</span></h3><p><span class="en">A calm countryside scene.</span><span class="pa" lang="pa">ਸ਼ਾਂਤ ਪੇਂਡੂ ਦ੍ਰਿਸ਼।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🚜</span><h3><span class="en">/image a tractor in a mustard field</span><span class="pa" lang="pa">/image ਸਰ੍ਹੋਂ ਦੇ ਖੇਤ ਵਿੱਚ ਟਰੈਕਟਰ</span></h3><p><span class="en">Bright yellow flowers and a blue sky.</span><span class="pa" lang="pa">ਪੀਲੇ ਫੁੱਲ ਤੇ ਨੀਲਾ ਅਸਮਾਨ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🥛</span><h3><span class="en">/image a tall steel glass of lassi on a table</span><span class="pa" lang="pa">/image ਮੇਜ਼ ’ਤੇ ਲੱਸੀ ਦਾ ਉੱਚਾ ਗਲਾਸ</span></h3><p><span class="en">A food picture for a menu or post.</span><span class="pa" lang="pa">ਮੀਨੂ ਜਾਂ ਪੋਸਟ ਲਈ ਖਾਣੇ ਦੀ ਤਸਵੀਰ।</span></p></div><div class="card"><span class="ic" aria-hidden="true">🎨</span><h3><span class="en">/image a colourful phulkari pattern</span><span class="pa" lang="pa">/image ਰੰਗ-ਬਿਰੰਗੀ ਫੁਲਕਾਰੀ ਦਾ ਨਮੂਨਾ</span></h3><p><span class="en">Good for ideas for crafts and designs.</span><span class="pa" lang="pa">ਦਸਤਕਾਰੀ ਤੇ ਡਿਜ਼ਾਈਨ ਦੇ ਵਿਚਾਰਾਂ ਲਈ ਵਧੀਆ।</span></p></div></div></div></section>
+<section class="block alt"><div class="wrap"><p class="lead"><span class="en">Pictures are made by AI and may be imperfect. Do not use them to mislead people, and check them before you publish or sell them. Requests for unsafe content are blocked.</span><span class="pa" lang="pa">ਤਸਵੀਰਾਂ AI ਬਣਾਉਂਦਾ ਹੈ ਤੇ ਇਹ ਪੂਰੀਆਂ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਇਨ੍ਹਾਂ ਨਾਲ ਲੋਕਾਂ ਨੂੰ ਗੁਮਰਾਹ ਨਾ ਕਰੋ, ਅਤੇ ਛਾਪਣ ਜਾਂ ਵੇਚਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਲਓ। ਅਸੁਰੱਖਿਅਤ ਮੰਗਾਂ ਰੋਕ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।</span></p></div></section>
+<section class="block"><div class="wrap"><div class="cta-band"><p><span class="en">Ready to try it?</span><span class="pa" lang="pa">ਅਜ਼ਮਾਉਣ ਲਈ ਤਿਆਰ ਹੋ?</span></p><a class="cta light" href="/"><span class="en">Start chatting</span><span class="pa" lang="pa">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</span></a></div></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-help" data-panel="help" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">How to use</span><span class="pa" lang="pa">ਵਰਤੋਂ ਗਾਈਡ</span></h2><p class="psub"><span class="en">From first tap to useful answer in four steps.</span><span class="pa" lang="pa">ਪਹਿਲੀ ਟੈਪ ਤੋਂ ਕੰਮ ਦੇ ਜਵਾਬ ਤੱਕ, ਚਾਰ ਕਦਮਾਂ ਵਿੱਚ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><h2 class="title"><span class="en">Four steps</span><span class="pa" lang="pa">ਚਾਰ ਕਦਮ</span></h2><ol class="stepgrid"><li><h3><span class="en">Sign in with Google</span><span class="pa" lang="pa">Google ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ</span></h3><p><span class="en">Open the chat page and tap the Google button. Only your name, email and photo are used.</span><span class="pa" lang="pa">ਚੈਟ ਪੰਨਾ ਖੋਲ੍ਹੋ ਤੇ Google ਬਟਨ ਦਬਾਓ। ਸਿਰਫ਼ ਤੁਹਾਡਾ ਨਾਮ, ਈਮੇਲ ਤੇ ਫ਼ੋਟੋ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।</span></p></li><li><h3><span class="en">Pick your language</span><span class="pa" lang="pa">ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</span></h3><p><span class="en">Use the language picker. It sets the language of the page and the default for answers.</span><span class="pa" lang="pa">ਭਾਸ਼ਾ ਚੁਣਨ ਵਾਲਾ ਮੀਨੂ ਵਰਤੋ। ਇਹ ਪੰਨੇ ਦੀ ਭਾਸ਼ਾ ਤੇ ਜਵਾਬਾਂ ਦੀ ਮੂਲ ਭਾਸ਼ਾ ਤੈਅ ਕਰਦਾ ਹੈ।</span></p></li><li><h3><span class="en">Type or speak</span><span class="pa" lang="pa">ਲਿਖੋ ਜਾਂ ਬੋਲੋ</span></h3><p><span class="en">Type your question, or tap the microphone and speak. Press Enter to send and Shift+Enter for a new line.</span><span class="pa" lang="pa">ਸਵਾਲ ਲਿਖੋ, ਜਾਂ ਮਾਈਕ ’ਤੇ ਟੈਪ ਕਰਕੇ ਬੋਲੋ। ਭੇਜਣ ਲਈ Enter ਤੇ ਨਵੀਂ ਲਾਈਨ ਲਈ Shift+Enter ਦਬਾਓ।</span></p></li><li><h3><span class="en">Read, listen, copy</span><span class="pa" lang="pa">ਪੜ੍ਹੋ, ਸੁਣੋ, ਕਾਪੀ ਕਰੋ</span></h3><p><span class="en">Answers stream in as they are written. Turn on Voice replies to hear them, or use Copy under any answer.</span><span class="pa" lang="pa">ਜਵਾਬ ਲਿਖੇ ਜਾਣ ਦੇ ਨਾਲ ਹੀ ਦਿਸਦੇ ਹਨ। ਸੁਣਨ ਲਈ ਆਵਾਜ਼ ਵਾਲੇ ਜਵਾਬ ਚਾਲੂ ਕਰੋ, ਜਾਂ ਕਿਸੇ ਵੀ ਜਵਾਬ ਹੇਠਾਂ ਕਾਪੀ ਵਰਤੋ।</span></p></li></ol></div></section><section class="block alt"><div class="wrap"><h2 class="title"><span class="en">Things to try</span><span class="pa" lang="pa">ਇਹ ਅਜ਼ਮਾਓ</span></h2><ul class="examples"><li><span class="en">“Write a polite leave letter for my school.”</span><span class="pa" lang="pa">“ਮੇਰੇ ਸਕੂਲ ਲਈ ਛੁੱਟੀ ਦੀ ਸ਼ਿਸ਼ਟ ਚਿੱਠੀ ਲਿਖੋ।”</span></li><li><span class="en">“ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ ਕਿਵੇਂ ਬਣਾਈਏ?”</span><span class="pa" lang="pa">“How do I make sarson da saag?”</span></li><li><span class="en">“Translate this into Hindi: Please send me the bill.”</span><span class="pa" lang="pa">“ਇਸ ਦਾ ਹਿੰਦੀ ਅਨੁਵਾਦ ਕਰੋ: Please send me the bill.”</span></li><li><span class="en">“Explain photosynthesis simply.”</span><span class="pa" lang="pa">“ਪ੍ਰਕਾਸ਼ ਸੰਸਲੇਸ਼ਣ ਸੌਖੇ ਢੰਗ ਨਾਲ ਸਮਝਾਓ।”</span></li><li><span class="en">“ki haal hai? ajj mausam kiwen hai?”</span><span class="pa" lang="pa">“ki haal hai? ajj mausam kiwen hai?”</span></li></ul></div></section><section class="block "><div class="wrap"><h2 class="title"><span class="en">Tips for better answers</span><span class="pa" lang="pa">ਵਧੀਆ ਜਵਾਬਾਂ ਲਈ ਸੁਝਾਅ</span></h2><ul class="ticks"><li><span class="en">Be specific. Say who the answer is for, how long it should be and what language you want.</span><span class="pa" lang="pa">ਸਾਫ਼ ਲਿਖੋ। ਦੱਸੋ ਕਿ ਜਵਾਬ ਕਿਸ ਲਈ ਹੈ, ਕਿੰਨਾ ਲੰਮਾ ਹੋਵੇ ਤੇ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਚਾਹੀਦਾ ਹੈ।</span></li><li><span class="en">Ask a follow-up. hstar remembers the recent messages of the chat.</span><span class="pa" lang="pa">ਅਗਲਾ ਸਵਾਲ ਪੁੱਛੋ। hstar ਚੈਟ ਦੇ ਹਾਲੀਆ ਸੁਨੇਹੇ ਯਾਦ ਰੱਖਦਾ ਹੈ।</span></li><li><span class="en">Start a fresh topic with the New chat button so old messages do not confuse the answer.</span><span class="pa" lang="pa">ਨਵੇਂ ਵਿਸ਼ੇ ਲਈ ਨਵੀਂ ਚੈਟ ਬਟਨ ਵਰਤੋ ਤਾਂ ਜੋ ਪੁਰਾਣੇ ਸੁਨੇਹੇ ਜਵਾਬ ਨੂੰ ਉਲਝਾਉਣ ਨਾ।</span></li><li><span class="en">For health, legal or money questions, always check the answer with a qualified person.</span><span class="pa" lang="pa">ਸਿਹਤ, ਕਾਨੂੰਨ ਜਾਂ ਪੈਸੇ ਦੇ ਸਵਾਲਾਂ ਲਈ ਜਵਾਬ ਕਿਸੇ ਯੋਗ ਮਾਹਰ ਤੋਂ ਜ਼ਰੂਰ ਜਾਂਚ ਲਓ।</span></li></ul></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-faq" data-panel="faq" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Questions</span><span class="pa" lang="pa">ਸਵਾਲ</span></h2><p class="psub"><span class="en">Quick answers to what people ask most.</span><span class="pa" lang="pa">ਸਭ ਤੋਂ ਵੱਧ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲਾਂ ਦੇ ਛੋਟੇ ਜਵਾਬ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><div class="faq"><details><summary><span class="en">Is hstar free?</span><span class="pa" lang="pa">ਕੀ hstar ਮੁਫ਼ਤ ਹੈ?</span></summary><p><span class="en">Yes. You only need a Google account to sign in.</span><span class="pa" lang="pa">ਹਾਂ। ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਸਿਰਫ਼ ਇੱਕ Google ਖਾਤਾ ਚਾਹੀਦਾ ਹੈ।</span></p></details><details><summary><span class="en">Do I need a special keyboard?</span><span class="pa" lang="pa">ਕੀ ਮੈਨੂੰ ਖ਼ਾਸ ਕੀਬੋਰਡ ਚਾਹੀਦਾ ਹੈ?</span></summary><p><span class="en">No. Type in Roman letters, like “ki haal hai”, and hstar replies in Gurmukhi. You can also use voice input.</span><span class="pa" lang="pa">ਨਹੀਂ। ਰੋਮਨ ਅੱਖਰਾਂ ਵਿੱਚ ਲਿਖੋ, ਜਿਵੇਂ “ki haal hai”, ਤੇ hstar ਗੁਰਮੁਖੀ ਵਿੱਚ ਜਵਾਬ ਦੇਵੇਗਾ। ਤੁਸੀਂ ਆਵਾਜ਼ ਇਨਪੁੱਟ ਵੀ ਵਰਤ ਸਕਦੇ ਹੋ।</span></p></details><details><summary><span class="en">Why do I have to sign in?</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ ਕਿਉਂ ਕਰਨਾ ਪੈਂਦਾ ਹੈ?</span></summary><p><span class="en">Signing in keeps the service fair for everyone and lets your chat be saved separately from other people’s on the same device.</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ ਨਾਲ ਸੇਵਾ ਸਭ ਲਈ ਨਿਰਪੱਖ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਇੱਕੋ ਡਿਵਾਈਸ ’ਤੇ ਤੁਹਾਡੀ ਚੈਟ ਦੂਜਿਆਂ ਦੀ ਚੈਟ ਤੋਂ ਵੱਖਰੀ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੀ ਹੈ।</span></p></details><details><summary><span class="en">Where are my chats stored?</span><span class="pa" lang="pa">ਮੇਰੀਆਂ ਚੈਟਾਂ ਕਿੱਥੇ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀਆਂ ਹਨ?</span></summary><p><span class="en">In your own browser, one chat per Google account. Clearing your browser data, or using New chat, removes them. Your messages are sent to AI services only to produce an answer.</span><span class="pa" lang="pa">ਤੁਹਾਡੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ, ਹਰ Google ਖਾਤੇ ਲਈ ਇੱਕ ਚੈਟ। ਬ੍ਰਾਊਜ਼ਰ ਡਾਟਾ ਮਿਟਾਉਣ ਜਾਂ ਨਵੀਂ ਚੈਟ ਨਾਲ ਇਹ ਹਟ ਜਾਂਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਸਿਰਫ਼ ਜਵਾਬ ਬਣਾਉਣ ਲਈ AI ਸੇਵਾਵਾਂ ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ।</span></p></details><details><summary><span class="en">Can hstar be wrong?</span><span class="pa" lang="pa">ਕੀ hstar ਗ਼ਲਤ ਹੋ ਸਕਦਾ ਹੈ?</span></summary><p><span class="en">Yes. It can make mistakes or sound sure when it is not. Check important information such as medical, legal or money matters.</span><span class="pa" lang="pa">ਹਾਂ। ਇਹ ਗ਼ਲਤੀ ਕਰ ਸਕਦਾ ਹੈ ਜਾਂ ਪੱਕਾ ਹੋਣ ਦਾ ਭੁਲੇਖਾ ਦੇ ਸਕਦਾ ਹੈ। ਸਿਹਤ, ਕਾਨੂੰਨ ਜਾਂ ਪੈਸੇ ਵਰਗੀ ਜ਼ਰੂਰੀ ਜਾਣਕਾਰੀ ਦੀ ਜਾਂਚ ਕਰ ਲਓ।</span></p></details><details><summary><span class="en">Why is there no voice for my language on my device?</span><span class="pa" lang="pa">ਮੇਰੇ ਡਿਵਾਈਸ ਵਿੱਚ ਭਾਸ਼ਾ ਦੀ ਆਵਾਜ਼ ਕਿਉਂ ਨਹੀਂ ਹੈ?</span></summary><p><span class="en">Reading aloud needs a voice for your language installed on your phone or computer (look in your device’s text-to-speech settings). Voice input works best in Chrome or Edge.</span><span class="pa" lang="pa">ਉੱਚੀ ਪੜ੍ਹਨ ਲਈ ਫ਼ੋਨ ਜਾਂ ਕੰਪਿਊਟਰ ਵਿੱਚ ਭਾਸ਼ਾ ਦੀ ਆਵਾਜ਼ ਇੰਸਟਾਲ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ (ਡਿਵਾਈਸ ਦੀਆਂ ਟੈਕਸਟ-ਟੂ-ਸਪੀਚ ਸੈਟਿੰਗਾਂ ਵੇਖੋ)। ਆਵਾਜ਼ ਇਨਪੁੱਟ Chrome ਜਾਂ Edge ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਚੱਲਦਾ ਹੈ।</span></p></details><details><summary><span class="en">The chat says it could not answer. What now?</span><span class="pa" lang="pa">ਚੈਟ ਕਹਿੰਦੀ ਹੈ ਕਿ ਜਵਾਬ ਨਹੀਂ ਮਿਲਿਆ। ਹੁਣ ਕੀ ਕਰਾਂ?</span></summary><p><span class="en">Check your internet connection and send the message again. Free AI services sometimes reach their limit for a minute, so waiting a little often fixes it.</span><span class="pa" lang="pa">ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਚੈੱਕ ਕਰੋ ਤੇ ਸੁਨੇਹਾ ਦੁਬਾਰਾ ਭੇਜੋ। ਮੁਫ਼ਤ AI ਸੇਵਾਵਾਂ ਕਈ ਵਾਰ ਇੱਕ ਮਿੰਟ ਲਈ ਆਪਣੀ ਹੱਦ ’ਤੇ ਪਹੁੰਚ ਜਾਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਥੋੜ੍ਹੀ ਉਡੀਕ ਅਕਸਰ ਕੰਮ ਕਰ ਦਿੰਦੀ ਹੈ।</span></p></details><details><summary><span class="en">Is hstar for children?</span><span class="pa" lang="pa">ਕੀ hstar ਬੱਚਿਆਂ ਲਈ ਹੈ?</span></summary><p><span class="en">It is a general-purpose assistant. Younger children should use it with a parent or teacher.</span><span class="pa" lang="pa">ਇਹ ਆਮ ਮਕਸਦ ਵਾਲਾ ਸਹਾਇਕ ਹੈ। ਛੋਟੇ ਬੱਚਿਆਂ ਨੂੰ ਇਹ ਮਾਪਿਆਂ ਜਾਂ ਅਧਿਆਪਕ ਨਾਲ ਵਰਤਣਾ ਚਾਹੀਦਾ ਹੈ।</span></p></details></div></div></section><section class="block "><div class="wrap"><div class="cta-band"><p><span class="en">Still stuck?</span><span class="pa" lang="pa">ਹਾਲੇ ਵੀ ਮੁਸ਼ਕਲ ਹੈ?</span></p><a class="cta light" href="#contact"><span class="en">Contact us</span><span class="pa" lang="pa">ਸੰਪਰਕ ਕਰੋ</span></a></div></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-about" data-panel="about" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">About</span><span class="pa" lang="pa">ਸਾਡੇ ਬਾਰੇ</span></h2><p class="psub"><span class="en">A chatbot that speaks your language.</span><span class="pa" lang="pa">ਇੱਕ ਚੈਟਬੋਟ ਜੋ ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਬੋਲਦਾ ਹੈ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><div class="en"><div class="prose"><h2>Why hstar exists</h2>
+<p>Most AI tools work best in English. Many people think, talk and write in their own language, often in Roman letters on their phones. hstar is built so that you can ask in the way that comes naturally and get a clear answer back, in your own script when you want it.</p>
+<h2>What it is</h2>
+<p>hstar is created by Panj Studio. It is a free chatbot website. It helps with everyday things: recipes, letters and emails, homework, translation, and questions about Punjab’s history and culture. It can also read answers aloud, listen to your voice, and create images. hstar also provides a free API key, so you can use its chat and image creation in your own website or app.</p>
+<h2>What we care about</h2></div>
+<div class="cards three">
+<div class="card"><span class="ic" aria-hidden="true">🌾</span><h3>Your language first</h3><p>Your language is not an afterthought. Gurmukhi answers, Roman input and a translated interface are part of the main design.</p></div>
+<div class="card"><span class="ic" aria-hidden="true">⚡</span><h3>Quick and simple</h3><p>Answers stream in right away, and there is nothing to install or configure to start.</p></div>
+<div class="card"><span class="ic" aria-hidden="true">🔒</span><h3>Respect for privacy</h3><p>Your chats are kept in your own browser. See the <a href="#privacy">privacy policy</a> for the details.</p></div></div>
+<div class="prose"><h2>An honest note</h2>
+<p>hstar is powered by AI language models. They are helpful, but they can be wrong, especially on recent events, local facts and specialist topics. Please double-check anything important.</p></div></div><div class="pa" lang="pa"><div class="prose"><h2>hstar ਕਿਉਂ ਬਣਿਆ</h2>
+<p>ਜ਼ਿਆਦਾਤਰ AI ਸੰਦ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਚੱਲਦੇ ਹਨ। ਬਹੁਤ ਸਾਰੇ ਲੋਕ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੀ ਸੋਚਦੇ, ਬੋਲਦੇ ਤੇ ਲਿਖਦੇ ਹਨ, ਅਕਸਰ ਫ਼ੋਨ ’ਤੇ ਰੋਮਨ ਅੱਖਰਾਂ ਵਿੱਚ। hstar ਇਸ ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ ਕਿ ਤੁਸੀਂ ਆਪਣੇ ਸੁਭਾਵਿਕ ਢੰਗ ਨਾਲ ਪੁੱਛ ਸਕੋ ਤੇ ਸਾਫ਼ ਜਵਾਬ ਲੈ ਸਕੋ, ਆਪਣੀ ਲਿਪੀ ਵਿੱਚ ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ।</p>
+<h2>ਇਹ ਕੀ ਹੈ</h2>
+<p>hstar ਇੱਕ ਮੁਫ਼ਤ ਚੈਟਬੋਟ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਹ ਰੋਜ਼ਮੱਰਾ ਦੇ ਕੰਮਾਂ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ: ਪਕਵਾਨ, ਚਿੱਠੀਆਂ ਤੇ ਈਮੇਲਾਂ, ਪੜ੍ਹਾਈ, ਅਨੁਵਾਦ, ਅਤੇ ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਤੇ ਸਭਿਆਚਾਰ ਬਾਰੇ ਸਵਾਲ। ਇਹ ਜਵਾਬ ਉੱਚੀ ਪੜ੍ਹ ਸਕਦਾ ਹੈ, ਤੁਹਾਡੀ ਆਵਾਜ਼ ਸੁਣ ਸਕਦਾ ਹੈ ਅਤੇ ਤਸਵੀਰਾਂ ਵੀ ਬਣਾ ਸਕਦਾ ਹੈ।</p>
+<h2>ਸਾਡੀਆਂ ਤਰਜੀਹਾਂ</h2></div>
+<div class="cards three">
+<div class="card"><span class="ic" aria-hidden="true">🌾</span><h3>ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਭਾਸ਼ਾ</h3><p>ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਕੋਈ ਬਾਅਦ ਦੀ ਗੱਲ ਨਹੀਂ। ਗੁਰਮੁਖੀ ਜਵਾਬ, ਰੋਮਨ ਇਨਪੁੱਟ ਤੇ ਅਨੁਵਾਦਿਤ ਇੰਟਰਫੇਸ ਮੁੱਖ ਡਿਜ਼ਾਈਨ ਦਾ ਹਿੱਸਾ ਹਨ।</p></div>
+<div class="card"><span class="ic" aria-hidden="true">⚡</span><h3>ਤੇਜ਼ ਤੇ ਸਾਦਾ</h3><p>ਜਵਾਬ ਤੁਰੰਤ ਲਿਖੇ ਜਾਣੇ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦੇ ਹਨ, ਤੇ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਕੁਝ ਇੰਸਟਾਲ ਜਾਂ ਸੈੱਟ ਨਹੀਂ ਕਰਨਾ ਪੈਂਦਾ।</p></div>
+<div class="card"><span class="ic" aria-hidden="true">🔒</span><h3>ਗੋਪਨੀਯਤਾ ਦਾ ਸਤਿਕਾਰ</h3><p>ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਤੁਹਾਡੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ। ਵੇਰਵਿਆਂ ਲਈ <a href="#privacy">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</a> ਵੇਖੋ।</p></div></div>
+<div class="prose"><h2>ਇੱਕ ਸੱਚੀ ਗੱਲ</h2>
+<p>hstar ਨੂੰ AI ਭਾਸ਼ਾ ਮਾਡਲ ਚਲਾਉਂਦੇ ਹਨ। ਇਹ ਮਦਦਗਾਰ ਹਨ, ਪਰ ਗ਼ਲਤ ਵੀ ਹੋ ਸਕਦੇ ਹਨ, ਖ਼ਾਸ ਕਰਕੇ ਤਾਜ਼ਾ ਘਟਨਾਵਾਂ, ਸਥਾਨਕ ਤੱਥਾਂ ਤੇ ਮਾਹਰ ਵਿਸ਼ਿਆਂ ਬਾਰੇ। ਕਿਰਪਾ ਕਰਕੇ ਕੋਈ ਵੀ ਜ਼ਰੂਰੀ ਗੱਲ ਦੁਬਾਰਾ ਜਾਂਚ ਲਓ।</p></div></div></div></section><section class="block "><div class="wrap"><div class="cta-band"><p><span class="en">Ready when you are.</span><span class="pa" lang="pa">ਜਦੋਂ ਤੁਸੀਂ ਤਿਆਰ ਹੋ, ਅਸੀਂ ਹਾਜ਼ਰ ਹਾਂ।</span></p><a class="cta light" href="/"><span class="en">Start chatting</span><span class="pa" lang="pa">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</span></a></div></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-contact" data-panel="contact" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Contact</span><span class="pa" lang="pa">ਸੰਪਰਕ</span></h2><p class="psub"><span class="en">We would love to hear from you.</span><span class="pa" lang="pa">ਅਸੀਂ ਤੁਹਾਡੀ ਗੱਲ ਸੁਣਨਾ ਚਾਹੁੰਦੇ ਹਾਂ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><p class="lead"><span class="en">The quickest way to reach us is through our social pages. Send a message or leave a comment and we will see it.</span><span class="pa" lang="pa">ਸਾਡੇ ਤੱਕ ਪਹੁੰਚਣ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ ਸਾਡੇ ਸੋਸ਼ਲ ਪੰਨੇ ਹਨ। ਸੁਨੇਹਾ ਭੇਜੋ ਜਾਂ ਟਿੱਪਣੀ ਕਰੋ, ਅਸੀਂ ਵੇਖ ਲਵਾਂਗੇ।</span></p>
+<div class="cards three"><a class="card linkcard" href="https://www.instagram.com/punjab_ai1019" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📸</span><h3>Instagram</h3><p><span class="en">Updates, tips and messages</span><span class="pa" lang="pa">ਅੱਪਡੇਟ, ਸੁਝਾਅ ਤੇ ਸੁਨੇਹੇ</span></p></a><a class="card linkcard" href="https://youtube.com/@punjab-ai-xyz" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">▶️</span><h3>YouTube</h3><p><span class="en">Videos and how-to guides</span><span class="pa" lang="pa">ਵੀਡੀਓ ਤੇ ਵਰਤੋਂ ਗਾਈਡਾਂ</span></p></a><a class="card linkcard" href="https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">👍</span><h3>Facebook</h3><p><span class="en">News and community</span><span class="pa" lang="pa">ਖ਼ਬਰਾਂ ਤੇ ਭਾਈਚਾਰਾ</span></p></a><a class="card linkcard" href="https://wa.me/919417439901" target="_blank" rel="noopener"><span class="ic" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#25D366;font-size:1.8rem">💬</span><h3>WhatsApp</h3><p><span class="en">Chat with us on WhatsApp<br><b>+91 94174 39901</b></span><span class="pa" lang="pa">ਵਟਸਐਪ ’ਤੇ ਸਾਡੇ ਨਾਲ ਗੱਲ ਕਰੋ<br><b>+91 94174 39901</b></span></p></a><a class="card linkcard" href="tel:+919417439901"><span class="ic" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#1E88E5;font-size:1.8rem">📞</span><h3>Customer Care</h3><p><span class="en">Tap to call us<br><b>+91 94174 39901</b></span><span class="pa" lang="pa">ਕਾਲ ਕਰਨ ਲਈ ਦਬਾਓ<br><b>+91 94174 39901</b></span></p></a></div></div></section><section class="block alt"><div class="wrap"><div class="prose"><h2><span class="en">When you write to us</span><span class="pa" lang="pa">ਸਾਨੂੰ ਲਿਖਣ ਵੇਲੇ</span></h2>
+<ul class="ticks"><li><span class="en">Tell us what you were doing and what you expected to happen.</span><span class="pa" lang="pa">ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਸੀ ਤੇ ਕੀ ਹੋਣ ਦੀ ਉਮੀਦ ਸੀ।</span></li>
+<li><span class="en">Mention your device and browser, for example “Android, Chrome”.</span><span class="pa" lang="pa">ਆਪਣਾ ਡਿਵਾਈਸ ਤੇ ਬ੍ਰਾਊਜ਼ਰ ਦੱਸੋ, ਜਿਵੇਂ “Android, Chrome”।</span></li>
+<li><span class="en">Never send passwords or private details in a message.</span><span class="pa" lang="pa">ਕਿਸੇ ਸੁਨੇਹੇ ਵਿੱਚ ਪਾਸਵਰਡ ਜਾਂ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਕਦੇ ਨਾ ਭੇਜੋ।</span></li></ul>
+<p><span class="en">Many answers are already in the <a href="#faq">FAQ</a> and the <a href="#help">how-to guide</a>.</span><span class="pa" lang="pa">ਬਹੁਤ ਸਾਰੇ ਜਵਾਬ ਪਹਿਲਾਂ ਹੀ <a href="#faq">ਸਵਾਲ</a> ਤੇ <a href="#help">ਵਰਤੋਂ ਗਾਈਡ</a> ਵਿੱਚ ਮੌਜੂਦ ਹਨ।</span></p></div></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-privacy" data-panel="privacy" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Privacy policy</span><span class="pa" lang="pa">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</span></h2><p class="psub"><span class="en">What we collect, why, and the choices you have.</span><span class="pa" lang="pa">ਅਸੀਂ ਕੀ ਇਕੱਠਾ ਕਰਦੇ ਹਾਂ, ਕਿਉਂ, ਅਤੇ ਤੁਹਾਡੇ ਕੋਲ ਕਿਹੜੇ ਵਿਕਲਪ ਹਨ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><div class="en"><div class="prose"><p class="meta">Last updated: 20 October 2026</p>
+<h2>What we collect</h2>
+<ul><li><b>Google sign-in:</b> your name, email address and profile photo, to show who is signed in.</li>
+<li><b>Your messages:</b> the text you type or speak, and image descriptions, so an answer can be produced.</li></ul>
+<h2>How it is used</h2>
+<ul><li>Your recent messages are sent to third-party AI services (such as Groq and Google Gemini) to write a reply. Those services process the text under their own terms and privacy policies.</li>
+<li>We use a signed cookie to keep you signed in for up to 30 days. It holds your name, email and photo, not your password.</li>
+<li>We do not sell your data and we do not show ads.</li></ul>
+<h2>Where your chats live</h2>
+<p>Your chat history is saved in your own browser on your device, one chat per Google account. It is not stored in a public database. Use <b>New chat</b> or clear your browser data to remove it.</p>
+<h2>Voice</h2>
+<p>Voice input uses your browser’s speech recognition. In Chrome and Edge this can send audio to the browser maker’s speech service. Reading answers aloud happens on your device.</p>
+<h2>Your choices</h2>
+<ul><li>Sign out at any time from the home page or the chat page.</li>
+<li>Delete your chat by choosing New chat or clearing site data.</li>
+<li>Remove hstar’s access from your Google account settings.</li></ul>
+<h2>Sensitive information</h2>
+<p>Please do not type passwords, bank details or other private information into the chat.</p>
+<h2>Changes</h2>
+<p>We may update this policy and will change the date above when we do. Questions? See the <a href="#contact">contact page</a>.</p></div></div><div class="pa" lang="pa"><div class="prose"><p class="meta">ਆਖ਼ਰੀ ਅੱਪਡੇਟ: 20 ਅਕਤੂਬਰ 2026</p>
+<h2>ਅਸੀਂ ਕੀ ਇਕੱਠਾ ਕਰਦੇ ਹਾਂ</h2>
+<ul><li><b>Google ਸਾਈਨ ਇਨ:</b> ਤੁਹਾਡਾ ਨਾਮ, ਈਮੇਲ ਪਤਾ ਤੇ ਪ੍ਰੋਫ਼ਾਈਲ ਫ਼ੋਟੋ, ਇਹ ਦਿਖਾਉਣ ਲਈ ਕਿ ਕੌਣ ਸਾਈਨ ਇਨ ਹੈ।</li>
+<li><b>ਤੁਹਾਡੇ ਸੁਨੇਹੇ:</b> ਜੋ ਲਿਖਤ ਤੁਸੀਂ ਲਿਖਦੇ ਜਾਂ ਬੋਲਦੇ ਹੋ, ਅਤੇ ਤਸਵੀਰਾਂ ਦੇ ਵੇਰਵੇ, ਤਾਂ ਜੋ ਜਵਾਬ ਬਣਾਇਆ ਜਾ ਸਕੇ।</li></ul>
+<h2>ਇਹ ਕਿਵੇਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ</h2>
+<ul><li>ਜਵਾਬ ਲਿਖਣ ਲਈ ਤੁਹਾਡੇ ਹਾਲੀਆ ਸੁਨੇਹੇ ਤੀਜੀ ਧਿਰ ਦੀਆਂ AI ਸੇਵਾਵਾਂ (ਜਿਵੇਂ Groq ਤੇ Google Gemini) ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ। ਉਹ ਸੇਵਾਵਾਂ ਆਪਣੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਗੋਪਨੀਯਤਾ ਨੀਤੀਆਂ ਅਨੁਸਾਰ ਲਿਖਤ ਨੂੰ ਸੰਭਾਲਦੀਆਂ ਹਨ।</li>
+<li>ਤੁਹਾਨੂੰ 30 ਦਿਨਾਂ ਤੱਕ ਸਾਈਨ ਇਨ ਰੱਖਣ ਲਈ ਅਸੀਂ ਇੱਕ ਦਸਤਖ਼ਤ ਵਾਲੀ ਕੁਕੀ ਵਰਤਦੇ ਹਾਂ। ਇਸ ਵਿੱਚ ਤੁਹਾਡਾ ਨਾਮ, ਈਮੇਲ ਤੇ ਫ਼ੋਟੋ ਹੁੰਦੇ ਹਨ, ਪਾਸਵਰਡ ਨਹੀਂ।</li>
+<li>ਅਸੀਂ ਤੁਹਾਡਾ ਡਾਟਾ ਨਹੀਂ ਵੇਚਦੇ ਅਤੇ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ ਦਿਖਾਉਂਦੇ।</li></ul>
+<h2>ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਕਿੱਥੇ ਰਹਿੰਦੀਆਂ ਹਨ</h2>
+<p>ਤੁਹਾਡਾ ਚੈਟ ਇਤਿਹਾਸ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਦੇ ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੁੰਦਾ ਹੈ, ਹਰ Google ਖਾਤੇ ਲਈ ਇੱਕ ਚੈਟ। ਇਹ ਕਿਸੇ ਜਨਤਕ ਡਾਟਾਬੇਸ ਵਿੱਚ ਨਹੀਂ ਰੱਖਿਆ ਜਾਂਦਾ। ਇਸਨੂੰ ਹਟਾਉਣ ਲਈ <b>ਨਵੀਂ ਚੈਟ</b> ਵਰਤੋ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਡਾਟਾ ਮਿਟਾਓ।</p>
+<h2>ਆਵਾਜ਼</h2>
+<p>ਆਵਾਜ਼ ਇਨਪੁੱਟ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਦੀ ਸਪੀਚ ਪਛਾਣ ਵਰਤਦਾ ਹੈ। Chrome ਤੇ Edge ਵਿੱਚ ਇਹ ਆਡੀਓ ਬ੍ਰਾਊਜ਼ਰ ਬਣਾਉਣ ਵਾਲੀ ਕੰਪਨੀ ਦੀ ਸਪੀਚ ਸੇਵਾ ਨੂੰ ਭੇਜ ਸਕਦਾ ਹੈ। ਜਵਾਬ ਉੱਚੀ ਪੜ੍ਹਨ ਦਾ ਕੰਮ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ’ਤੇ ਹੁੰਦਾ ਹੈ।</p>
+<h2>ਤੁਹਾਡੇ ਵਿਕਲਪ</h2>
+<ul><li>ਮੁੱਖ ਪੰਨੇ ਜਾਂ ਚੈਟ ਪੰਨੇ ਤੋਂ ਕਦੇ ਵੀ ਸਾਈਨ ਆਊਟ ਕਰੋ।</li>
+<li>ਨਵੀਂ ਚੈਟ ਚੁਣ ਕੇ ਜਾਂ ਸਾਈਟ ਡਾਟਾ ਮਿਟਾ ਕੇ ਆਪਣੀ ਚੈਟ ਹਟਾਓ।</li>
+<li>ਆਪਣੀਆਂ Google ਖਾਤਾ ਸੈਟਿੰਗਾਂ ਤੋਂ hstar ਦੀ ਪਹੁੰਚ ਹਟਾਓ।</li></ul>
+<h2>ਸੰਵੇਦਨਸ਼ੀਲ ਜਾਣਕਾਰੀ</h2>
+<p>ਕਿਰਪਾ ਕਰਕੇ ਚੈਟ ਵਿੱਚ ਪਾਸਵਰਡ, ਬੈਂਕ ਵੇਰਵੇ ਜਾਂ ਹੋਰ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਾ ਲਿਖੋ।</p>
+<h2>ਬਦਲਾਅ</h2>
+<p>ਅਸੀਂ ਇਸ ਨੀਤੀ ਨੂੰ ਅੱਪਡੇਟ ਕਰ ਸਕਦੇ ਹਾਂ ਤੇ ਅਜਿਹਾ ਕਰਨ ’ਤੇ ਉੱਪਰ ਦਿੱਤੀ ਤਾਰੀਖ਼ ਬਦਲ ਦਿਆਂਗੇ। ਸਵਾਲ? <a href="#contact">ਸੰਪਰਕ ਪੰਨਾ</a> ਵੇਖੋ।</p></div></div></div></section>
+</div>
+</section>
+
+<section class="panel info" id="p-terms" data-panel="terms" hidden>
+<header class="ph"><h2 class="ptitle"><span class="en">Terms of use</span><span class="pa" lang="pa">ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ</span></h2><p class="psub"><span class="en">Plain rules for using hstar.</span><span class="pa" lang="pa">hstar ਵਰਤਣ ਦੇ ਸਾਦੇ ਨਿਯਮ।</span></p></header>
+<div class="pbody">
+<section class="block "><div class="wrap"><div class="en"><div class="prose"><p class="meta">Last updated: 20 October 2026</p>
+<h2>Using hstar</h2>
+<p>By using hstar you agree to these terms. If you do not agree, please do not use the service.</p>
+<h2>What the service is</h2>
+<p>hstar is a free chatbot that uses AI language models. Answers are generated automatically and may be incorrect, incomplete or out of date.</p>
+<h2>Not professional advice</h2>
+<p>Do not rely on hstar for medical, legal, financial or safety decisions. Talk to a qualified professional.</p>
+<h2>Your responsibilities</h2>
+<ul><li>Do not use the service to break the law, harass others, create harmful or deceptive content, or try to damage or overload the service.</li>
+<li>Do not try to bypass sign-in, usage limits or security.</li>
+<li>You are responsible for what you ask and for how you use the answers and images you receive.</li></ul>
+<h2>Usage limits</h2>
+<p>To keep the service available to everyone we limit how many messages can be sent each minute. We may change or end the service, or block misuse, at any time.</p>
+<h2>Content</h2>
+<p>You keep the rights to what you write. AI answers and images may resemble existing material, so check before you publish or sell them.</p>
+<h2>No warranty</h2>
+<p>The service is provided “as is”, without promises that it will always be available or error-free. To the extent the law allows, we are not liable for losses from using it.</p>
+<h2>Changes and contact</h2>
+<p>We may update these terms and will change the date above. Questions? See the <a href="#contact">contact page</a>. Please also read the <a href="#privacy">privacy policy</a>.</p></div></div><div class="pa" lang="pa"><div class="prose"><p class="meta">ਆਖ਼ਰੀ ਅੱਪਡੇਟ: 20 ਅਕਤੂਬਰ 2026</p>
+<h2>hstar ਦੀ ਵਰਤੋਂ</h2>
+<p>hstar ਵਰਤ ਕੇ ਤੁਸੀਂ ਇਨ੍ਹਾਂ ਸ਼ਰਤਾਂ ਨਾਲ ਸਹਿਮਤ ਹੁੰਦੇ ਹੋ। ਜੇ ਸਹਿਮਤ ਨਹੀਂ, ਤਾਂ ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਸੇਵਾ ਨਾ ਵਰਤੋ।</p>
+<h2>ਇਹ ਸੇਵਾ ਕੀ ਹੈ</h2>
+<p>hstar ਇੱਕ ਮੁਫ਼ਤ ਚੈਟਬੋਟ ਹੈ ਜੋ AI ਭਾਸ਼ਾ ਮਾਡਲ ਵਰਤਦਾ ਹੈ। ਜਵਾਬ ਆਪਣੇ-ਆਪ ਬਣਦੇ ਹਨ ਅਤੇ ਗ਼ਲਤ, ਅਧੂਰੇ ਜਾਂ ਪੁਰਾਣੇ ਹੋ ਸਕਦੇ ਹਨ।</p>
+<h2>ਪੇਸ਼ੇਵਰ ਸਲਾਹ ਨਹੀਂ</h2>
+<p>ਸਿਹਤ, ਕਾਨੂੰਨੀ, ਵਿੱਤੀ ਜਾਂ ਸੁਰੱਖਿਆ ਦੇ ਫ਼ੈਸਲਿਆਂ ਲਈ hstar ’ਤੇ ਭਰੋਸਾ ਨਾ ਕਰੋ। ਕਿਸੇ ਯੋਗ ਮਾਹਰ ਨਾਲ ਗੱਲ ਕਰੋ।</p>
+<h2>ਤੁਹਾਡੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ</h2>
+<ul><li>ਸੇਵਾ ਨੂੰ ਕਾਨੂੰਨ ਤੋੜਨ, ਦੂਜਿਆਂ ਨੂੰ ਤੰਗ ਕਰਨ, ਨੁਕਸਾਨਦੇਹ ਜਾਂ ਧੋਖੇ ਵਾਲੀ ਸਮੱਗਰੀ ਬਣਾਉਣ, ਜਾਂ ਸੇਵਾ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਜਾਂ ਓਵਰਲੋਡ ਕਰਨ ਲਈ ਨਾ ਵਰਤੋ।</li>
+<li>ਸਾਈਨ ਇਨ, ਵਰਤੋਂ ਦੀਆਂ ਹੱਦਾਂ ਜਾਂ ਸੁਰੱਖਿਆ ਨੂੰ ਟੱਪਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰੋ।</li>
+<li>ਤੁਸੀਂ ਜੋ ਪੁੱਛਦੇ ਹੋ ਅਤੇ ਮਿਲੇ ਜਵਾਬਾਂ ਤੇ ਤਸਵੀਰਾਂ ਨੂੰ ਜਿਵੇਂ ਵਰਤਦੇ ਹੋ, ਉਸ ਦੇ ਜ਼ਿੰਮੇਵਾਰ ਤੁਸੀਂ ਹੋ।</li></ul>
+<h2>ਵਰਤੋਂ ਦੀਆਂ ਹੱਦਾਂ</h2>
+<p>ਸੇਵਾ ਨੂੰ ਸਭ ਲਈ ਉਪਲਬਧ ਰੱਖਣ ਵਾਸਤੇ ਅਸੀਂ ਹਰ ਮਿੰਟ ਵਿੱਚ ਭੇਜੇ ਜਾ ਸਕਣ ਵਾਲੇ ਸੁਨੇਹਿਆਂ ਦੀ ਗਿਣਤੀ ਸੀਮਤ ਰੱਖਦੇ ਹਾਂ। ਅਸੀਂ ਕਿਸੇ ਵੀ ਸਮੇਂ ਸੇਵਾ ਬਦਲ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦੇ ਹਾਂ, ਜਾਂ ਦੁਰਵਰਤੋਂ ਰੋਕ ਸਕਦੇ ਹਾਂ।</p>
+<h2>ਸਮੱਗਰੀ</h2>
+<p>ਜੋ ਤੁਸੀਂ ਲਿਖਦੇ ਹੋ ਉਸ ਦੇ ਹੱਕ ਤੁਹਾਡੇ ਕੋਲ ਰਹਿੰਦੇ ਹਨ। AI ਦੇ ਜਵਾਬ ਤੇ ਤਸਵੀਰਾਂ ਮੌਜੂਦਾ ਸਮੱਗਰੀ ਨਾਲ ਮਿਲਦੇ-ਜੁਲਦੇ ਹੋ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ ਛਾਪਣ ਜਾਂ ਵੇਚਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰ ਲਓ।</p>
+<h2>ਕੋਈ ਗਾਰੰਟੀ ਨਹੀਂ</h2>
+<p>ਸੇਵਾ “ਜਿਵੇਂ ਹੈ ਤਿਵੇਂ” ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਇਸ ਵਾਅਦੇ ਤੋਂ ਬਿਨਾਂ ਕਿ ਇਹ ਹਮੇਸ਼ਾ ਉਪਲਬਧ ਜਾਂ ਗ਼ਲਤੀ-ਰਹਿਤ ਹੋਵੇਗੀ। ਕਾਨੂੰਨ ਜਿੱਥੋਂ ਤੱਕ ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ, ਇਸਨੂੰ ਵਰਤਣ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਲਈ ਅਸੀਂ ਜ਼ਿੰਮੇਵਾਰ ਨਹੀਂ।</p>
+<h2>ਬਦਲਾਅ ਤੇ ਸੰਪਰਕ</h2>
+<p>ਅਸੀਂ ਇਨ੍ਹਾਂ ਸ਼ਰਤਾਂ ਨੂੰ ਅੱਪਡੇਟ ਕਰ ਸਕਦੇ ਹਾਂ ਤੇ ਉੱਪਰ ਦਿੱਤੀ ਤਾਰੀਖ਼ ਬਦਲ ਦਿਆਂਗੇ। ਸਵਾਲ? <a href="#contact">ਸੰਪਰਕ ਪੰਨਾ</a> ਵੇਖੋ। ਕਿਰਪਾ ਕਰਕੇ <a href="#privacy">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</a> ਵੀ ਪੜ੍ਹੋ।</p></div></div></div></section>
+</div>
+</section>
+  </main>
+</div>
+<p class="credit"><span class="en">hstar is created by Panj Studio. hstar can make mistakes. Check important information.</span><span class="pa" lang="pa">hstar ਨੂੰ ਪੰਜ ਸਟੂਡੀਓ ਨੇ ਬਣਾਇਆ ਹੈ। hstar ਗ਼ਲਤੀ ਕਰ ਸਕਦਾ ਹੈ। ਜ਼ਰੂਰੀ ਜਾਣਕਾਰੀ ਦੀ ਜਾਂਚ ਕਰ ਲਓ।</span></p>
+
+<script src="auth.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const IDS = ["account", "general", "apikey", "features", "help", "faq", "about", "contact", "privacy", "terms"];
+  const T = {
+    en: { google: "Google", email: "Email code", saved: "Saved.",
+          sure: "Delete your saved name and API key and sign out? This cannot be undone.",
+          noKey: "You do not have an API key yet.",
+          chatUse: (u, n) => `Chat today: ${u} / ${n}`, imgUse: (u, n) => `Images today: ${u} / ${n}`,
+          net: "Could not reach the server. Try again." },
+    pa: { google: "Google", email: "ਈਮੇਲ ਕੋਡ", saved: "ਸੰਭਾਲ ਲਿਆ।",
+          sure: "ਸੰਭਾਲਿਆ ਨਾਮ ਅਤੇ API ਕੁੰਜੀ ਮਿਟਾ ਕੇ ਸਾਈਨ ਆਊਟ ਕਰਨਾ ਹੈ? ਇਹ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦਾ।",
+          noKey: "ਤੁਹਾਡੇ ਕੋਲ ਹਾਲੇ ਕੋਈ API ਕੁੰਜੀ ਨਹੀਂ ਹੈ।",
+          chatUse: (u, n) => `ਅੱਜ ਚੈਟ: ${u} / ${n}`, imgUse: (u, n) => `ਅੱਜ ਤਸਵੀਰਾਂ: ${u} / ${n}`,
+          net: "ਸਰਵਰ ਨਹੀਂ ਮਿਲਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" }
+  };
+  const panels = Array.from(document.querySelectorAll(".panel"));
+  const tabs = Array.from(document.querySelectorAll("[data-go]"));
+  const strip = $("tabs");
+  let lang = "en"; try { lang = localStorage.getItem("lang") === "pa" ? "pa" : "en"; } catch (e) {}
+  let me = null;
+  let signedIn = null;               // null while we are still asking the server
+
+  /* ---------- tabs ---------- */
+  const idFromHash = () => { try { return decodeURIComponent(location.hash.slice(1)).toLowerCase(); } catch (e) { return ""; } };
+  function tabLabel(id) {
+    const a = tabs.find((t) => t.dataset.go === id);
+    const s = a && a.querySelector(lang === "pa" ? ".pa" : ".en");
+    return s ? s.textContent : "";
+  }
+  function show(id, fromUser) {
+    if (!IDS.includes(id)) id = signedIn ? "account" : "features";
+    panels.forEach((p) => { p.hidden = p.dataset.panel !== id; });
+    tabs.forEach((a) => { if (a.dataset.go === id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    document.title = tabLabel(id) + " | " + (lang === "pa" ? "ਸੈਟਿੰਗਾਂ" : "Settings") + " | HSTAR";
+    const on = tabs.find((a) => a.dataset.go === id);
+    if (on && strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2 });
+    if (fromUser) { const top = document.querySelector(".shell").offsetTop; if (window.scrollY > top) window.scrollTo(0, top); }
+  }
+  addEventListener("hashchange", () => show(idFromHash(), true));
+
+  /* ---------- language ---------- */
+  function paint() {
+    const t = T[lang];
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    const cur = IDS.find((id) => { const p = $("p-" + id); return p && !p.hidden; });
+    if (cur) document.title = tabLabel(cur) + " | " + (lang === "pa" ? "ਸੈਟਿੰਗਾਂ" : "Settings") + " | HSTAR";
+    if (!me) return;
+    $("method").textContent = me.method === "email" ? t.email : t.google;
+    $("joined").textContent = me.joined ? new Date(me.joined).toLocaleDateString(lang === "pa" ? "pa-IN" : "en-GB", { day: "numeric", month: "long", year: "numeric" }) : "-";
+    const k = me.key, box = $("keyInfo"); box.innerHTML = "";
+    if (!k || !k.has) { const p = document.createElement("p"); p.className = "hint"; p.textContent = t.noKey; box.append(p); return; }
+    for (const x of [k.prefix + "••••••••", t.chatUse(k.used, k.limit), t.imgUse(k.imageUsed, k.imageLimit)]) {
+      const s = document.createElement("span"); s.className = "pill"; s.textContent = x; box.append(s);
+    }
+  }
+  document.querySelectorAll(".lang [data-lang]").forEach((b) => b.addEventListener("click", () => {
+    lang = b.dataset.lang; try { localStorage.setItem("lang", lang); } catch (e) {} paint();
+  }));
+
+  /* ---------- theme and color (same choices as the icon in the top bar) ---------- */
+  const themeBox = $("themeBox");
+  function paintTheme() {
+    const cur = window.PAITheme ? window.PAITheme.get() : (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+    themeBox.querySelectorAll("[data-theme-set]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeSet === cur)));
+  }
+  themeBox.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-theme-set]");
+    if (b && window.PAITheme) { window.PAITheme.set(b.dataset.themeSet); paintTheme(); }
+  });
+  new MutationObserver(paintTheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  paintTheme();
+
+  (function colors() {
+    const box = $("swBox");
+    if (!window.PAIColor) return;
+    function draw() {
+      box.innerHTML = "";
+      window.PAIColor.list.forEach((c) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "sw"; b.title = c.n; b.setAttribute("aria-label", c.n);
+        b.style.setProperty("--c1", c.c1); b.style.setProperty("--c2", c.c2);
+        b.setAttribute("aria-pressed", String(c.id === window.PAIColor.get().id));
+        b.addEventListener("click", () => { window.PAIColor.set(c.id); draw(); });
+        box.append(b);
+      });
+    }
+    draw();
+  })();
+
+  /* ---------- account ---------- */
+  function applyAuth() {
+    document.querySelectorAll("[data-signedin]").forEach((el) => { el.hidden = signedIn !== true; });
+    document.querySelectorAll("[data-signedout]").forEach((el) => { el.hidden = signedIn !== false; });
+    if (!me) return;
+    $("av").innerHTML = ""; $("av").append(PAI.avatar({ name: me.name, email: me.email, picture: me.picture }, "avatar big"));
+    $("nm").textContent = me.name; $("em").textContent = me.email; $("name").value = me.name;
+    paint();
+  }
+  $("saveName").addEventListener("click", async () => {
+    $("nameOk").hidden = $("nameErr").hidden = true;
+    try {
+      const r = await fetch("api/profile", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: $("name").value }) });
+      const d = await r.json().catch(() => ({}));
+      if (r.status === 401) return location.replace("login.html?next=settings.html");
+      if (!r.ok) throw new Error(d.error || T[lang].net);
+      me.name = d.name; applyAuth(); $("nameOk").textContent = T[lang].saved; $("nameOk").hidden = false;
+    } catch (e) { $("nameErr").textContent = e.message || T[lang].net; $("nameErr").hidden = false; }
+  });
+  $("out").addEventListener("click", async () => { await PAI.logout(); location.replace("login.html"); });
+  $("del").addEventListener("click", async () => {
+    if (!confirm(T[lang].sure)) return;
+    $("delErr").hidden = true;
+    try {
+      const r = await fetch("api/account", { method: "DELETE" });
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || T[lang].net);
+      try { google.accounts.id.disableAutoSelect(); } catch (e) {}
+      location.replace("login.html");
+    } catch (e) { $("delErr").textContent = e.message || T[lang].net; $("delErr").hidden = false; }
+  });
+
+  /* ---------- start ---------- */
+  paint();
+  if (IDS.includes(idFromHash())) show(idFromHash(), false);   // a link such as /settings#privacy opens at once
+  (async function () {
+    try {
+      const r = await fetch("api/profile");
+      if (r.ok) { me = await r.json(); signedIn = true; } else { signedIn = false; }
+    } catch (e) { signedIn = false; }
+    applyAuth();
+    if (!IDS.includes(idFromHash())) show("", false);          // no tab chosen: Account when signed in, else Features
+  })();
+})();
+</script>
+<script src="/langpick.js" defer></script>
+</body>
+</html>

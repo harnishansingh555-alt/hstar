@@ -1,10 +1,5 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
-
 User-agent: *
 Allow: /
+Disallow: /api/
 
 Sitemap: https://hstar.chat/sitemap.xml

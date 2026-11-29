@@ -28,7 +28,7 @@
         b.title = b.ariaLabel = "Light / dark theme";
         b.onclick = function () { set(get() === "dark" ? "light" : "dark"); };
         var gear = host.querySelector(".gearlink"), lang = host.querySelector(".lang");
-        if (gear) host.insertBefore(b, gear); else if (lang) host.insertBefore(b, lang); else host.appendChild(b);
+        var ref = gear || lang; if (ref && ref.parentNode) ref.parentNode.insertBefore(b, ref); else host.appendChild(b);
       }
     }
     paint(get());

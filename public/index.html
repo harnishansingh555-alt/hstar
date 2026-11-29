@@ -4,26 +4,27 @@
 <meta charset="UTF-8">
 <meta name="application-name" content="HSTAR">
 <meta property="og:site_name" content="HSTAR">
-<meta name="description" content="hstar is a free AI chatbot that talks in many languages. Create images from text and get a free API key for your own website or app.">
-<meta property="og:title" content="HSTAR | Free multilingual AI chatbot">
-<meta property="og:description" content="hstar is a free AI chatbot that talks in many languages. Create images from text and get a free API key for your own website or app.">
+<meta name="description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.">
+<meta property="og:title" content="HSTAR: Free AI Chat in 140+ Languages, Punjabi, Hindi & More">
+<meta property="og:description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.">
 <meta property="og:image" content="https://hstar.chat/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HSTAR: Free AI Chat in 140+ Languages, Punjabi, Hindi & More"><meta name="twitter:description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice."><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hstar.chat/og-image.png">
 <link rel="canonical" href="https://hstar.chat/">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HSTAR | Free multilingual AI chatbot</title>
+<title>HSTAR: Free AI Chat in 140+ Languages, Punjabi, Hindi & More</title>
 <meta name="theme-color" content="#FAF9F5">
-<script src="/theme-toggle.js?v=3"></script>
+<script src="/theme-toggle.js?v=4"></script>
 <script src="/theme-color.js"></script>
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" href="/favicon-96.png?v=3" sizes="96x96">
-<link rel="icon" type="image/png" href="/favicon-144.png?v=3" sizes="144x144">
-<link rel="icon" type="image/png" href="/favicon-192.png?v=3" sizes="192x192">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="hstar">
@@ -229,43 +230,37 @@ a.iconbtn{text-decoration:none}.iconbtn.gearlink:hover{background:var(--mist)}.g
 <link rel="stylesheet" href="/responsive.css">
 <link rel="stylesheet" href="/theme.css?v=3">
 <script src="/theme.js?v=3"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hstar.chat/#website","name":"HSTAR","alternateName":["hstar","Hstar"],"url":"https://hstar.chat/","inLanguage":["en","pa","hi"],"publisher":{"@id":"https://hstar.chat/#org"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hstar.chat/#org","name":"HSTAR","url":"https://hstar.chat/","logo":{"@type":"ImageObject","url":"https://hstar.chat/logo-512.png","width":512,"height":512},"image":"https://hstar.chat/og-image.png","sameAs":["https://www.instagram.com/punjab_ai1019","https://youtube.com/@punjab-ai-xyz","https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hstar.chat/#website","name":"HSTAR","alternateName":["hstar","Hstar","HSTAR AI","hstar.chat"],"description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","url":"https://hstar.chat/","inLanguage":["en","pa","hi"],"publisher":{"@id":"https://hstar.chat/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hstar.chat/#org","name":"HSTAR","url":"https://hstar.chat/","logo":{"@type":"ImageObject","url":"https://hstar.chat/logo-512.png","width":512,"height":512},"image":"https://hstar.chat/og-image.png","description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","sameAs":["https://www.instagram.com/punjab_ai1019","https://youtube.com/@punjab-ai-xyz","https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr"]}</script>
 </head>
 <body>
 <div class="app" id="app">
   <aside class="side" id="side">
-    <a class="brand" href="/" aria-label="hstar"><img src="/logo.svg?v=2" alt=""><b>hstar</b></a>
+    <a class="brand" href="/" aria-label="hstar"><img src="/logo.svg?v=3" alt=""><b>HSTAR</b></a>
     <button class="newchat" id="reset" type="button"></button>
     <div class="clabel" id="clabel"></div>
     <div id="chatList"></div>
     <div class="sfoot">
       <div class="pmenu" id="pmenu" role="menu" hidden>
         <div class="pm-head"><div class="nm" id="pmName"></div><div class="em" id="pmEmail"></div></div>
-        <a role="menuitem" href="profile.html" id="pmProfile"></a>
+        <a role="menuitem" href="settings.html#account" id="pmProfile"></a>
         <div class="pm-row"><span id="pmLang"></span><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="pa" aria-pressed="false">ਪੰਜਾਬੀ</button></div></div>
         <button role="menuitem" type="button" id="installBtn" hidden></button>
         <button role="menuitem" type="button" id="pmOut"></button>
         <div class="pm-sep"></div>
         <a role="menuitem" href="api-key.html" id="pmKey"></a>
         <div class="pm-sep"></div>
-        <a role="menuitem" href="help.html" id="pm_help"></a>
-        <a role="menuitem" href="features.html" id="pm_features"></a>
-        <a role="menuitem" href="faq.html" id="pm_faq"></a>
-        <a role="menuitem" href="about.html" id="pm_about"></a>
-        <a role="menuitem" href="contact.html" id="pm_contact"></a>
-        <a role="menuitem" href="privacy.html" id="pm_privacy"></a>
-        <a role="menuitem" href="terms.html" id="pm_terms"></a>
+        <a role="menuitem" href="settings.html#help" id="pm_help"></a>
       </div>
       <button class="userbox" id="userbox" type="button" aria-haspopup="menu" aria-expanded="false" hidden></button>
     </div>
   </aside>
   <div class="scrim" id="scrim"></div>
   <main class="main" id="main" aria-label="Chat">
-    <div class="bar"><button class="iconbtn" id="menuBtn" type="button" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><span id="barTitle"></span><button class="pillbtn" id="liveBtn" type="button"></button><button class="pillbtn" id="voiceOut" type="button" aria-pressed="false"></button><a class="iconbtn gearlink" href="profile.html" aria-label="Profile and settings" title="Profile and settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a></div>
+    <div class="bar"><button class="iconbtn" id="menuBtn" type="button" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><span id="barTitle"></span><button class="pillbtn" id="liveBtn" type="button"></button><button class="pillbtn" id="voiceOut" type="button" aria-pressed="false"></button><a class="iconbtn gearlink" href="settings.html#account" aria-label="Profile and settings" title="Profile and settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a></div>
     <div class="stage">
       <div id="log" role="log" aria-live="polite"></div>
-      <div class="welcome"><img class="wlogo" src="/logo.svg?v=2" alt="hstar"><h1 id="greet"></h1><p class="tag" id="tagline"></p><div class="chips" id="chips"></div></div>
+      <div class="welcome"><img class="wlogo" src="/logo.svg?v=3" alt="hstar"><h1 id="greet"></h1><p class="tag" id="tagline"></p><div class="chips" id="chips"></div></div>
       <button class="tobottom" id="toBottom" type="button" hidden aria-label="Scroll down"></button>
     </div>
     <div class="composer">
@@ -287,7 +282,7 @@ a.iconbtn{text-decoration:none}.iconbtn.gearlink:hover{background:var(--mist)}.g
     </div>
     <div class="gate" id="gate" hidden>
       <div class="box">
-        <img src="/logo.svg?v=2" alt="">
+        <img src="/logo.svg?v=3" alt="">
         <h2 id="gateT"></h2><p id="gateP"></p>
         <div id="gbtn"></div>
         <div class="err" id="gateErr" role="alert" hidden></div>
@@ -320,7 +315,7 @@ const T = {
     error: "Couldn’t reach hstar. Check your connection and send again.",
     copy: "Copy", copied: "Copied", signout: "Sign out", profile: "Profile",
     image: "Create image", imagePh: "Describe the image you want…", imageDone: "Here is your image.", download: "Download", attach: "Attach a file", imageOn: "Image mode: describe the picture you want", fileDefault: "Please look at the attached file and help me with it.", tooMany: "You can attach up to 4 files.", tooBig: "That file is too big (limit about 5 MB).", badType: "That file type is not supported. Use a picture, PDF or a text file.", imgMaking: "Creating your image… this can take up to a minute", queue: (n) => `In line: ${n}`, remove: "Remove",
-    chats: "Chats", noChats: "No chats yet", del: "Delete chat", delAsk: "Delete this chat?", themeL: "Switch light or dark theme", hint: "hstar can make mistakes. Check important facts.", gateT: "Sign in to start chatting", gateP: "Use your Google account. It takes one tap and there is no new password.",
+    chats: "Chats", noChats: "No chats yet", del: "Delete chat", delAsk: "Delete this chat?", themeL: "Switch light or dark theme", hint: "HSTAR can make mistakes. Check important facts.", gateT: "Sign in to start chatting", gateP: "Use your Google account. It takes one tap and there is no new password.",
     gateS: "We only use your name, email and photo. Chats stay in your browser.",
     hello: (n) => n ? `Sat Sri Akal, ${n}` : "Sat Sri Akal", how: "How can I help you today?",
     stop: "Stop", regen: "Write again", good: "Good answer", bad: "Bad answer", readAloud: "Read aloud", scrollDown: "Scroll down", thinking: "Thinking…",
@@ -627,8 +622,8 @@ function renderUser() {
   if (!user) { box.hidden = true; menu.hidden = true; return; }
   box.hidden = false;
   const L = lang === "pa"
-    ? { profile: "ਪ੍ਰੋਫ਼ਾਈਲ ਅਤੇ ਸੈਟਿੰਗਾਂ", lang: "ਭਾਸ਼ਾ", out: "ਸਾਈਨ ਆਊਟ", key: "API ਕੁੰਜੀ", help: "ਕਿਵੇਂ ਵਰਤੀਏ",features: "ਖ਼ੂਬੀਆਂ",faq: "ਅਕਸਰ ਪੁੱਛੇ ਸਵਾਲ",about: "ਸਾਡੇ ਬਾਰੇ",contact: "ਸੰਪਰਕ",privacy: "ਪ੍ਰਾਈਵੇਸੀ ਨੀਤੀ",terms: "ਸ਼ਰਤਾਂ" }
-    : { profile: "Profile & settings", lang: "Language", out: "Sign out", key: "API key", help: "How to use",features: "Features",faq: "FAQ",about: "About",contact: "Contact",privacy: "Privacy policy",terms: "Terms" };
+    ? { profile: "ਸੈਟਿੰਗਾਂ", lang: "ਭਾਸ਼ਾ", out: "ਸਾਈਨ ਆਊਟ", key: "API ਕੁੰਜੀ", help: "ਕਿਵੇਂ ਵਰਤੀਏ" }
+    : { profile: "Settings", lang: "Language", out: "Sign out", key: "API key", help: "How to use" };
   const info = document.createElement("div"); info.className = "info";
   const nm = document.createElement("div"); nm.className = "nm"; nm.textContent = user.name;
   const em = document.createElement("div"); em.className = "em"; em.textContent = user.email;
@@ -637,7 +632,7 @@ function renderUser() {
   $("pmName").textContent = user.name; $("pmEmail").textContent = user.email;
   $("pmProfile").textContent = L.profile; $("pmLang").textContent = L.lang;
   $("pmOut").textContent = L.out; $("pmKey").textContent = L.key;
-  for (const k of ["help","features","faq","about","contact","privacy","terms"]) $("pm_" + k).textContent = L[k];
+  $("pm_help").textContent = L.help;
 }
 (function () {
   const box = $("userbox"), menu = $("pmenu");

@@ -1,285 +1,424 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="application-name" content="HSTAR">
+<meta name="application-name" content="HSTAR"><meta name="apple-mobile-web-app-title" content="HSTAR">
 <meta property="og:site_name" content="HSTAR">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HSTAR | Free multilingual AI chatbot</title>
-<meta name="description" content="hstar is a free AI chatbot that talks in many languages. Create images from text and get a free API key for your own website or app.">
-<meta name="theme-color" content="#FAF9F5">
-<meta property="og:title" content="HSTAR | Free multilingual AI chatbot">
-<meta property="og:description" content="hstar is a free AI chatbot that talks in many languages. Create images from text and get a free API key for your own website or app.">
+<title>Sign in to HSTAR: Free AI Chat in 140+ Languages</title>
+<meta name="description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.">
+<meta name="theme-color" content="#F5F4EE">
+<meta property="og:title" content="Sign in to HSTAR: Free AI Chat in 140+ Languages">
+<meta property="og:description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.">
 <link rel="canonical" href="https://hstar.chat/">
 <meta property="og:image" content="https://hstar.chat/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sign in to HSTAR: Free AI Chat in 140+ Languages"><meta name="twitter:description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice."><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hstar.chat/og-image.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" href="/favicon-96.png?v=3" sizes="96x96">
-<link rel="icon" type="image/png" href="/favicon-144.png?v=3" sizes="144x144">
-<link rel="icon" type="image/png" href="/favicon-192.png?v=3" sizes="192x192">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Noto+Sans+Gurmukhi:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="/theme-toggle.js?v=3"></script>
-<script src="/theme-color.js"></script>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=3">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Serif+Devanagari:wght@500&family=Noto+Serif+Gurmukhi:wght@500&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
 <style>
-html,body{background:var(--bg)!important;color:var(--ink)}
-body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;position:relative;overflow-x:hidden;font-family:"Bricolage Grotesque","Noto Sans Gurmukhi","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",sans-serif}
-.orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.7;mix-blend-mode:multiply;pointer-events:none;z-index:0}
-.o1{width:min(380px,60vw);height:min(380px,60vw);background:rgb(var(--a1-rgb));opacity:.42;left:8%;top:8%;animation:oa 11s ease-in-out infinite alternate}
-.o2{width:min(320px,55vw);height:min(320px,55vw);background:#C9B8F0;right:8%;top:14%;animation:ob 13s ease-in-out infinite alternate}
-.o3{width:min(340px,58vw);height:min(340px,58vw);background:#A8DCC4;left:28%;bottom:2%;animation:oc 15s ease-in-out infinite alternate}
-.o4{width:min(220px,40vw);height:min(220px,40vw);background:rgb(var(--a2-rgb));opacity:.5;right:22%;bottom:8%;animation:oa 12s ease-in-out infinite alternate-reverse}
-@keyframes oa{to{transform:translate(110px,50px) scale(1.2)}}@keyframes ob{to{transform:translate(-120px,80px) scale(.85)}}@keyframes oc{to{transform:translate(140px,-60px) scale(1.15)}}
-:root[data-theme="dark"] .orb{mix-blend-mode:screen;opacity:.22}
-.wd{position:fixed;font-weight:600;color:var(--muted);opacity:0;pointer-events:none;z-index:0;animation:wup 9s linear infinite}
-@keyframes wup{0%{opacity:0;transform:translateY(40px)}15%,70%{opacity:.75}100%{opacity:0;transform:translateY(-200px)}}
-.brandname{margin:10px 0 0;font-weight:800;font-size:1.5rem;letter-spacing:.14em;color:var(--ink)}
-.typed{margin:6px 0 0;min-height:2.7em;font-size:1.35rem;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;justify-content:center;color:var(--ink)}
-.typed i{display:inline-block;width:3px;height:1.2em;background:var(--a1);margin-left:3px;animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
-.top,.wrap,.pagelinks,.aboutline{position:relative;z-index:1}
-.top{display:flex;justify-content:flex-end;padding:16px clamp(16px,4vw,36px)}
-.wrap{flex:1;display:grid;place-items:center;width:100%;padding:8px 16px 28px}
-.card{background:color-mix(in srgb,var(--paper) 78%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);padding:clamp(26px,5vw,44px);width:100%;max-width:440px;position:relative;overflow:hidden;text-align:center;animation:rise .6s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--a1),var(--a2))}
-.card img.logo{width:58px;height:58px;border-radius:50%;box-shadow:0 6px 18px rgba(var(--a1-rgb),.3)}
-h1{margin:6px 0 6px;font-size:1.15rem!important;font-weight:600;color:var(--muted);font-size:1.6rem;line-height:1.2;letter-spacing:-.015em}
-.sub{margin:0 0 20px;color:var(--muted);font-size:.98rem}
-label{display:block;text-align:left;font-weight:600;font-size:.9rem;margin:0 0 6px}
-input.f{width:100%;font:inherit;font-size:1rem;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);transition:border-color .15s,box-shadow .15s}
-input.f:focus{outline:none;border-color:var(--a1);box-shadow:0 0 0 4px rgba(var(--a1-rgb),.16)}
-input.f.bad{border-color:#C0392B;box-shadow:0 0 0 4px rgba(192,57,43,.12)}
-.card .cta{width:100%;margin-top:14px;padding:14px 22px;border-radius:14px;font-size:1rem;position:relative}
-.cta[disabled]{opacity:.7;cursor:not-allowed;transform:none;box-shadow:none}
-.cta.busy{color:transparent!important}
-.cta.busy::after{content:"";position:absolute;width:20px;height:20px;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+:root{
+  --bg:#F5F4EE; --ink:#1F1E1D; --muted:#6B6A65; --line:#DDDACF;
+  --accent:#BD5B3B; --accent-d:#A94E31; --err:#B3261E; --focus:rgba(189,91,59,.30);
+  --serif:"Source Serif 4","Noto Serif Gurmukhi","Noto Serif Devanagari",Georgia,"Times New Roman",serif;
+  --sans:Inter,"Noto Sans Gurmukhi","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Noto Sans Bengali","Noto Sans Gujarati","Noto Sans Tamil","Noto Sans Telugu","Noto Sans Kannada","Noto Sans Malayalam","Noto Sans Thai","Noto Sans JP","Noto Sans KR","Noto Sans SC",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.top{display:flex;justify-content:flex-end;padding:calc(14px + env(safe-area-inset-top)) 20px 0}
+.lang{position:relative;display:inline-flex;align-items:center}
+.lang svg{position:absolute;pointer-events:none;color:var(--muted)}
+.lang .globe{inset-inline-start:12px}
+.lang .chev{inset-inline-end:12px}
+.lang select{appearance:none;-webkit-appearance:none;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:999px;height:40px;padding-block:0;padding-inline:36px 32px;font:500 14px var(--sans);cursor:pointer;max-width:70vw}
+.lang select:hover{border-color:#C9C5B8}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:8px 20px 28px}
+.card{width:100%;max-width:420px;text-align:center}
+.logo svg{width:96px;height:96px;display:block;margin:0 auto 14px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,6.4vw,38px);line-height:1.18;letter-spacing:-.012em;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 28px;font-size:16px;line-height:1.55}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;border-radius:12px;border:1px solid transparent;font:600 16px var(--sans);cursor:pointer;text-decoration:none;transition:background .15s,border-color .15s,box-shadow .15s,transform .05s}
+.btn:active{transform:translateY(1px)}
+.google{background:#fff;border-color:var(--line);color:var(--ink)}
+.google:hover{background:#FBFAF7;border-color:#C9C5B8}
+.primary{background:var(--accent);color:#fff}
+.primary:hover{background:var(--accent-d)}
+.btn[disabled]{opacity:.65;cursor:default}
+.btn:focus-visible,.link:focus-visible,select:focus-visible{outline:none;box-shadow:0 0 0 4px var(--focus)}
+.divider{display:flex;align-items:center;gap:14px;margin:22px 0;color:var(--muted);font-size:14px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+label{display:block;text-align:start;font-size:14px;font-weight:600;margin:0 0 8px}
+input[type=email]{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 16px;font:16px var(--sans);background:#fff;color:var(--ink);text-align:left}
+input[type=email]::placeholder{color:#A09E96}
+input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--focus)}
+.msg{min-height:20px;margin:6px 0 8px;color:var(--err);font-size:14px;text-align:start}
+.codes{display:flex;gap:10px;justify-content:center;direction:ltr;margin:4px 0 0}
+.codes input{flex:1;min-width:0;max-width:58px;height:64px;padding:0;text-align:center;font:600 26px var(--sans);border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.shown{font-weight:600;color:var(--ink);direction:ltr;unicode-bidi:isolate;word-break:break-all}
+.row{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px}
+.link{background:none;border:0;border-radius:8px;color:var(--accent);font:600 15px var(--sans);cursor:pointer;padding:6px 8px;text-decoration:underline;text-underline-offset:3px}
+.link[disabled]{color:var(--muted);text-decoration:none;cursor:default}
+.spinner{display:none;width:18px;height:18px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+.loading .spinner{display:inline-block}
+.step{animation:rise .35s ease both}
+.step[hidden]{display:none}
+footer{padding:14px 20px calc(24px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+footer .credit{margin-top:2px;font-weight:500}
 @keyframes spin{to{transform:rotate(360deg)}}
-.or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.86rem;margin:18px 0}
-.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
-#gbtn{display:flex;justify-content:center;min-height:44px}
-.gmsg{display:block;text-align:center;line-height:1.4}
-.err{color:#8A1C10;background:#FBE9E7;border-radius:12px;padding:10px 14px;margin:14px 0 0;font-size:.92rem;text-align:left}
-.ok{color:#1E5B47;background:#E6F3EE;border-radius:12px;padding:10px 14px;margin:0 0 16px;font-size:.92rem;text-align:left;overflow-wrap:anywhere}
-.sugg{margin:8px 0 0;font-size:.9rem;text-align:left;color:var(--muted)}
-.sugg button{font:inherit;font-weight:700;background:none;border:0;color:var(--a1);cursor:pointer;padding:0;text-decoration:underline}
-[hidden]{display:none!important}
-.otp{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(6px,2vw,10px);direction:ltr}
-.otp input{width:100%;min-width:0;aspect-ratio:1/1.12;text-align:center;font:inherit;font-size:1.6rem;font-weight:800;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:0;transition:border-color .15s,box-shadow .15s}
-.otp input:focus{outline:none;border-color:var(--a1);box-shadow:0 0 0 4px rgba(var(--a1-rgb),.16)}
-.otp input.bad{border-color:#C0392B}
-.otp.shake{animation:shake .4s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:380px){.codes{gap:7px}.codes input{height:56px;font-size:22px}}
+
+.gmsg{display:block;font-size:14px;color:var(--muted);line-height:1.5}
+#gbtn{display:flex;justify-content:center;min-height:44px;color-scheme:light}
+.sugg{margin:-2px 0 6px;font-size:14px;text-align:start;color:var(--muted)}
+.sugg button{font:600 14px var(--sans);background:none;border:0;color:var(--accent);cursor:pointer;padding:0;text-decoration:underline}
+.legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lang select optgroup{font-style:normal}
+.lang select{max-width:min(70vw,240px)}
+.logo svg{filter:drop-shadow(0 8px 18px rgba(47,102,240,.18))}
+.codes input:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--focus)}
+.codes input.bad{border-color:var(--err)}
+.shake{animation:shake .4s}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
-.tip{margin:12px 0 0;font-size:.85rem;color:var(--muted);text-align:left}
-.row{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:.92rem;flex-wrap:wrap}
-.linkbtn{font:inherit;background:none;border:0;color:var(--a1d);font-weight:600;cursor:pointer;padding:6px 0;text-decoration:underline}
-.linkbtn[disabled]{color:var(--muted);text-decoration:none;cursor:default}
-.small{margin:18px 0 0;font-size:.82rem;color:var(--muted)}
-.small a{color:inherit;font-weight:600}
-.pagelinks{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px;padding:0 16px 8px}.pagelinks a{color:var(--muted);font-weight:600;font-size:.95rem;text-decoration:none;padding:10px 4px}.pagelinks a:hover{color:var(--ink);text-decoration:underline}
-.aboutline{max-width:520px;margin:0 auto;padding:0 20px calc(26px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:.9rem}
-:root[data-theme="dark"] .err{background:#3A1D1A;color:#FFB4A9}:root[data-theme="dark"] .ok{background:#16322A;color:#8FE0C0}
-@media (prefers-reduced-motion:reduce){.card,.orb,.wd,.typed i{animation:none}.wd{display:none}}
 </style>
-<link rel="stylesheet" href="/responsive.css">
-<link rel="stylesheet" href="/theme.css?v=3">
-<script src="/theme.js?v=3"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hstar.chat/#website","name":"HSTAR","alternateName":["hstar","Hstar"],"url":"https://hstar.chat/","inLanguage":["en","pa","hi"],"publisher":{"@id":"https://hstar.chat/#org"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hstar.chat/#org","name":"HSTAR","url":"https://hstar.chat/","logo":{"@type":"ImageObject","url":"https://hstar.chat/logo-512.png","width":512,"height":512},"image":"https://hstar.chat/og-image.png","sameAs":["https://www.instagram.com/punjab_ai1019","https://youtube.com/@punjab-ai-xyz","https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hstar.chat/#website","name":"HSTAR","alternateName":["hstar","Hstar","HSTAR AI","hstar.chat"],"description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","url":"https://hstar.chat/","inLanguage":["en","pa","hi"],"publisher":{"@id":"https://hstar.chat/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hstar.chat/#org","name":"HSTAR","url":"https://hstar.chat/","logo":{"@type":"ImageObject","url":"https://hstar.chat/logo-512.png","width":512,"height":512},"image":"https://hstar.chat/og-image.png","description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","sameAs":["https://www.instagram.com/punjab_ai1019","https://youtube.com/@punjab-ai-xyz","https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr"]}</script>
 </head>
 <body>
-<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
-<span class="wd" style="left:10%;bottom:18%;animation-delay:0s">नमस्ते</span><span class="wd" style="left:82%;bottom:22%;animation-delay:2s">Hola</span><span class="wd" style="left:18%;bottom:8%;animation-delay:4s">ਸਤ ਸ੍ਰੀ ਅਕਾਲ</span><span class="wd" style="left:74%;bottom:10%;animation-delay:6s">Bonjour</span><span class="wd" style="left:5%;bottom:42%;animation-delay:7s">வணக்கம்</span><span class="wd" style="left:88%;bottom:46%;animation-delay:1s">مرحبا</span>
 <div class="top">
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" aria-pressed="true">English</button>
-    <button type="button" data-lang="pa" aria-pressed="false">ਪੰਜਾਬੀ</button>
+  <div class="lang">
+    <svg class="globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.7 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.7-4-9s1.4-6.4 4-9z"/></svg>
+    <select id="lang" aria-label="Language"></select>
+    <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
   </div>
 </div>
 
-<div class="wrap">
-  <main class="card">
-    <img class="logo" src="/logo.svg?v=2" alt="HSTAR"><div class="brandname">HSTAR</div>
-    <p class="typed" aria-hidden="true"><span id="typed"></span><i></i></p>
-    <h1 data-t="title">Sign in to hstar</h1>
-    <p class="sub" data-t="sub">Use Google, or get a 6-digit code on your email. No password needed.</p>
+<main>
+  <div class="card">
+    <div class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="HStar">
+  <defs>
+    <linearGradient id="lgstem" gradientUnits="userSpaceOnUse" x1="150" y1="90" x2="360" y2="420">
+      <stop offset="0" stop-color="#8DBBFF"/>
+      <stop offset="0.45" stop-color="#3B76FF"/>
+      <stop offset="1" stop-color="#1A3CB8"/>
+    </linearGradient>
+    <linearGradient id="lgband" gradientUnits="userSpaceOnUse" x1="206" y1="340" x2="306" y2="234">
+      <stop offset="0" stop-color="#5F9AFF"/>
+      <stop offset="1" stop-color="#C4DEFF"/>
+    </linearGradient>
+    <linearGradient id="lgring" gradientUnits="userSpaceOnUse" x1="-196" y1="0" x2="196" y2="0">
+      <stop offset="0" stop-color="#2F66F0"/>
+      <stop offset="0.55" stop-color="#6FA8FF"/>
+      <stop offset="1" stop-color="#B9D8FF"/>
+    </linearGradient>
+    <linearGradient id="lgsheen" gradientUnits="userSpaceOnUse" x1="0" y1="118" x2="0" y2="368">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lgspk" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#9CC8FF"/>
+      <stop offset="1" stop-color="#2F66F0"/>
+    </radialGradient>
+    <filter id="lgglow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
 
-    <div id="gbtn"></div>
-    <div class="or" data-t="orEmail">or continue with email</div>
+  <!-- orbit ring, back half (behind the H) -->
+  <g transform="translate(256 262) rotate(-22)">
+    <path d="M -196,0 A 196 70 0 0 1 196,0 A 196 56 0 0 0 -196,0 Z" fill="url(#lgring)" opacity=".55"/>
+  </g>
 
-    <form id="emailForm" novalidate>
-      <label for="email" data-t="emailL">Email address</label>
-      <input class="f" id="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com" required>
-      <div class="sugg" id="sugg" hidden><span data-t="didYou">Did you mean</span> <button type="button" id="suggBtn"></button>?</div>
-      <button class="cta" id="sendBtn" type="submit" data-t="send">Send me a code</button>
-    </form>
+  <!-- crossbar ribbon -->
+  <path d="M 206,300 C 244,296 270,272 306,234 L 306,274 C 272,310 246,338 206,342 Z" fill="url(#lgband)"/>
 
-    <form id="codeForm" novalidate hidden>
-      <div class="ok" id="sentMsg" role="status" aria-live="polite"></div>
-      <label for="d0" data-t="codeL">6-digit code</label>
-      <div class="otp" id="otp">
-        <input id="d0" inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="1">
-        <input inputmode="numeric" maxlength="1" aria-label="2">
-        <input inputmode="numeric" maxlength="1" aria-label="3">
-        <input inputmode="numeric" maxlength="1" aria-label="4">
-        <input inputmode="numeric" maxlength="1" aria-label="5">
-        <input inputmode="numeric" maxlength="1" aria-label="6">
-      </div>
-      <button class="cta" id="verifyBtn" type="submit" data-t="verify">Verify and continue</button>
-      <p class="tip" data-t="spam">Can’t see the email? Check your spam folder.</p>
-      <div class="row">
-        <button class="linkbtn" id="resendBtn" type="button" data-t="resend">Send a new code</button>
-        <button class="linkbtn" id="changeBtn" type="button" data-t="change">Use a different email</button>
-      </div>
-    </form>
+  <!-- stems -->
+  <path d="M 130,96 C 166,88 200,90 224,94 L 224,412 C 196,420 160,420 126,416 C 162,404 170,380 170,344 L 170,168 C 170,128 158,106 130,96 Z" fill="url(#lgstem)"/>
+  <path d="M 382,96 C 346,88 312,90 288,94 L 288,412 C 316,420 352,420 386,416 C 350,404 342,380 342,344 L 342,168 C 342,128 354,106 382,96 Z" fill="url(#lgstem)"/>
+  <rect x="180" y="118" width="12" height="250" rx="6" fill="url(#lgsheen)"/>
+  <rect x="320" y="118" width="12" height="250" rx="6" fill="url(#lgsheen)"/>
 
-    <div class="err" id="err" role="alert" hidden></div>
+  <!-- orbit ring, front half (over the H) -->
+  <g transform="translate(256 262) rotate(-22)">
+    <path d="M 196,0 A 196 70 0 0 1 -196,0 A 196 50 0 0 0 196,0 Z" fill="url(#lgring)"/>
+  </g>
 
-    <p class="small"><span data-t="agree">By continuing you agree to our</span> <a href="terms.html" data-t="terms">Terms</a> &amp; <a href="privacy.html" data-t="privacy">Privacy</a>.</p>
-    <p class="small" style="margin-top:6px"><span data-t="credit">hstar is created by Panj Studio.</span></p>
-  </main>
+  <!-- sparkles -->
+  <circle cx="428" cy="118" r="44" fill="#3B76FF" opacity=".35" filter="url(#lgglow)"/>
+  <path d="M 428,60 Q 435.54,110.46 486,118 Q 435.54,125.54 428,176 Q 420.46,125.54 370,118 Q 420.46,110.46 428,60 Z" fill="url(#lgspk)"/>
+  <path d="M 96,126 Q 98.86,145.14 118,148 Q 98.86,150.86 96,170 Q 93.14,150.86 74,148 Q 93.14,145.14 96,126 Z" fill="url(#lgspk)" opacity=".9"/>
+  <path d="M 430,358 Q 431.82,370.18 444,372 Q 431.82,373.82 430,386 Q 428.18,373.82 416,372 Q 428.18,370.18 430,358 Z" fill="url(#lgspk)" opacity=".8"/>
+</svg>
 </div>
 
-<script src="auth.js"></script>
+    <section id="step1" class="step">
+      <h1 data-i18n="title"></h1>
+      <p class="sub" data-i18n="sub"></p>
+
+      <div id="gbtn"></div>
+
+      <div class="divider" role="separator"><span data-i18n="or"></span></div>
+
+      <form id="emailForm" novalidate>
+        <label for="email" data-i18n="emailLabel"></label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" dir="ltr" data-i18n-ph="emailPh" required>
+        <div class="sugg" id="sugg" hidden><span data-i18n="didYou"></span> <button type="button" id="suggBtn"></button>?</div>
+        <p class="msg" id="msg1" role="alert"></p>
+        <button id="sendBtn" class="btn primary" type="submit"><span data-i18n="cont"></span><span class="spinner" aria-hidden="true"></span></button>
+      </form>
+    </section>
+
+    <section id="step2" class="step" hidden>
+      <h1 data-i18n="codeTitle"></h1>
+      <p class="sub"><span data-i18n="codeSub"></span> <span class="shown" id="shown"></span></p>
+
+      <form id="codeForm" novalidate>
+        <div class="codes" id="codes" role="group"></div>
+        <p class="msg" id="msg2" role="alert"></p>
+        <button id="verifyBtn" class="btn primary" type="submit"><span data-i18n="verify"></span><span class="spinner" aria-hidden="true"></span></button>
+      </form>
+
+      <div class="row">
+        <button id="resend" class="link" type="button"></button>
+        <button id="change" class="link" type="button" data-i18n="change"></button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div data-i18n="terms"></div>
+  <div class="legal"><a href="/settings#terms" data-i18n="termsLink"></a> · <a href="/settings#privacy" data-i18n="privacyLink"></a></div>
+  <div class="credit" dir="ltr">&copy; Panj Studio</div>
+</footer>
+
+<script src="/auth.js"></script>
 <script>
-const T = {
-  en: { brandH: "Ask anything,<br>in <em>any language.</em>", brandP: "Free AI chat in 140+ languages, with image creation and a free API key for your own app.", f1: "Free to use", f2: "No password to remember", f3: "Chats stay in your browser",
-        aboutLine: "hstar is a free AI chatbot in many languages. It also creates images from text and gives you a free API key.", nHome: "Home", nFeatures: "Features", nHelp: "How to use", nAbout: "About", nFaq: "FAQ", nContact: "Contact",
-        title: "Sign in to hstar", sub: "Use Google, or get a 6-digit code on your email. No password needed.", orEmail: "or continue with email", emailL: "Email address", didYou: "Did you mean", send: "Send me a code", codeL: "6-digit code", verify: "Verify and continue", spam: "Can’t see the email? Check your spam folder.", resend: "Send a new code", change: "Use a different email", agree: "By continuing you agree to our", terms: "Terms", privacy: "Privacy", credit: "hstar is created by Panj Studio.",
-        sent: "We sent a code to ", wait: "New code in ", sending: "Sending...", checking: "Checking...", bad: "Enter a valid email address.", badCode: "Enter the 6-digit code.", net: "Could not reach the server. Check your internet and try again." },
-  pa: { brandH: "ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ<br><em>ਕੁਝ ਵੀ ਪੁੱਛੋ।</em>", brandP: "140+ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਮੁਫ਼ਤ AI ਚੈਟ, ਤਸਵੀਰਾਂ ਬਣਾਉਣਾ ਅਤੇ ਤੁਹਾਡੀ ਆਪਣੀ ਐਪ ਲਈ ਮੁਫ਼ਤ API ਕੁੰਜੀ।", f1: "ਵਰਤੋਂ ਮੁਫ਼ਤ", f2: "ਪਾਸਵਰਡ ਯਾਦ ਰੱਖਣ ਦੀ ਲੋੜ ਨਹੀਂ", f3: "ਚੈਟਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ",
-        aboutLine: "hstar ਕਈ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਗੱਲ ਕਰਨ ਵਾਲਾ ਮੁਫ਼ਤ AI ਚੈਟਬੋਟ ਹੈ। ਇਹ ਲਿਖਤ ਤੋਂ ਤਸਵੀਰਾਂ ਵੀ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਮੁਫ਼ਤ API key ਦਿੰਦਾ ਹੈ।", nHome: "ਮੁੱਖ ਪੰਨਾ", nFeatures: "ਖ਼ੂਬੀਆਂ", nHelp: "ਵਰਤੋਂ ਕਿਵੇਂ ਕਰੀਏ", nAbout: "ਸਾਡੇ ਬਾਰੇ", nFaq: "ਸਵਾਲ-ਜਵਾਬ", nContact: "ਸੰਪਰਕ",
-        title: "hstar ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ", sub: "Google ਵਰਤੋ, ਜਾਂ ਆਪਣੀ ਈਮੇਲ ਉੱਤੇ 6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਲਓ। ਪਾਸਵਰਡ ਦੀ ਲੋੜ ਨਹੀਂ।", orEmail: "ਜਾਂ ਈਮੇਲ ਨਾਲ ਅੱਗੇ ਵਧੋ", emailL: "ਈਮੇਲ ਪਤਾ", didYou: "ਕੀ ਤੁਹਾਡਾ ਮਤਲਬ ਹੈ", send: "ਮੈਨੂੰ ਕੋਡ ਭੇਜੋ", codeL: "6 ਅੰਕਾਂ ਦਾ ਕੋਡ", verify: "ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਅੱਗੇ ਵਧੋ", spam: "ਈਮੇਲ ਨਹੀਂ ਦਿਸ ਰਹੀ? ਸਪੈਮ ਫੋਲਡਰ ਵੇਖੋ।", resend: "ਨਵਾਂ ਕੋਡ ਭੇਜੋ", change: "ਹੋਰ ਈਮੇਲ ਵਰਤੋ", agree: "ਅੱਗੇ ਵਧ ਕੇ ਤੁਸੀਂ ਸਾਡੀਆਂ", terms: "ਸ਼ਰਤਾਂ", privacy: "ਗੋਪਨੀਯਤਾ", credit: "hstar ਨੂੰ ਪੰਜ ਸਟੂਡੀਓ ਨੇ ਬਣਾਇਆ ਹੈ।",
-        sent: "ਅਸੀਂ ਕੋਡ ਭੇਜਿਆ ਹੈ: ", wait: "ਨਵਾਂ ਕੋਡ: ", sending: "ਭੇਜ ਰਹੇ ਹਾਂ...", checking: "ਜਾਂਚ ਰਹੇ ਹਾਂ...", bad: "ਸਹੀ ਈਮੇਲ ਪਤਾ ਲਿਖੋ।", badCode: "6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਲਿਖੋ।", net: "ਸਰਵਰ ਨਹੀਂ ਮਿਲਿਆ। ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" }
+const STR = {
+en:{name:"English",title:"Welcome to HSTAR",sub:"Sign in or create your account",google:"Continue with Google",or:"or",emailLabel:"Email address",emailPh:"you@example.com",cont:"Continue with email",codeTitle:"Check your email",codeSub:"We sent a 6-digit code to",verify:"Verify and continue",resend:"Resend code",resendIn:"Resend code in {s}s",change:"Use a different email",errEmail:"Please enter a valid email address.",errCode:"That code didn't work. Please try again.",errNet:"Something went wrong. Please try again.",terms:"By continuing, you agree to our Terms and Privacy Policy."},
+pa:{name:"ਪੰਜਾਬੀ",title:"HSTAR ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ",sub:"ਸਾਈਨ ਇਨ ਕਰੋ ਜਾਂ ਨਵਾਂ ਖਾਤਾ ਬਣਾਓ",google:"Google ਨਾਲ ਜਾਰੀ ਰੱਖੋ",or:"ਜਾਂ",emailLabel:"ਈਮੇਲ ਪਤਾ",emailPh:"you@example.com",cont:"ਈਮੇਲ ਨਾਲ ਜਾਰੀ ਰੱਖੋ",codeTitle:"ਆਪਣੀ ਈਮੇਲ ਵੇਖੋ",codeSub:"ਅਸੀਂ 6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਭੇਜਿਆ ਹੈ:",verify:"ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਜਾਰੀ ਰੱਖੋ",resend:"ਕੋਡ ਦੁਬਾਰਾ ਭੇਜੋ",resendIn:"{s} ਸਕਿੰਟ ਵਿੱਚ ਦੁਬਾਰਾ ਭੇਜੋ",change:"ਹੋਰ ਈਮੇਲ ਵਰਤੋ",errEmail:"ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਈਮੇਲ ਪਤਾ ਭਰੋ।",errCode:"ਇਹ ਕੋਡ ਸਹੀ ਨਹੀਂ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",errNet:"ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",terms:"ਜਾਰੀ ਰੱਖ ਕੇ ਤੁਸੀਂ ਸਾਡੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਪ੍ਰਾਈਵੇਸੀ ਨੀਤੀ ਨਾਲ ਸਹਿਮਤ ਹੁੰਦੇ ਹੋ।"},
+hi:{name:"हिन्दी",title:"HSTAR में आपका स्वागत है",sub:"साइन इन करें या नया खाता बनाएँ",google:"Google के साथ जारी रखें",or:"या",emailLabel:"ईमेल पता",emailPh:"you@example.com",cont:"ईमेल के साथ जारी रखें",codeTitle:"अपना ईमेल देखें",codeSub:"हमने 6 अंकों का कोड भेजा है:",verify:"सत्यापित करें और जारी रखें",resend:"कोड दोबारा भेजें",resendIn:"{s} सेकंड में दोबारा भेजें",change:"दूसरा ईमेल इस्तेमाल करें",errEmail:"कृपया सही ईमेल पता दर्ज करें।",errCode:"यह कोड सही नहीं है। फिर से कोशिश करें।",errNet:"कुछ गड़बड़ हो गई। फिर से कोशिश करें।",terms:"जारी रखकर आप हमारी शर्तों और गोपनीयता नीति से सहमत होते हैं।"},
+ur:{name:"اردو",rtl:1,title:"HSTAR میں خوش آمدید",sub:"سائن ان کریں یا نیا اکاؤنٹ بنائیں",google:"Google کے ساتھ جاری رکھیں",or:"یا",emailLabel:"ای میل ایڈریس",emailPh:"you@example.com",cont:"ای میل کے ساتھ جاری رکھیں",codeTitle:"اپنا ای میل چیک کریں",codeSub:"ہم نے 6 ہندسوں کا کوڈ بھیجا ہے:",verify:"تصدیق کریں اور جاری رکھیں",resend:"کوڈ دوبارہ بھیجیں",resendIn:"{s} سیکنڈ میں دوبارہ بھیجیں",change:"دوسرا ای میل استعمال کریں",errEmail:"براہِ کرم درست ای میل ایڈریس درج کریں۔",errCode:"یہ کوڈ درست نہیں ہے۔ دوبارہ کوشش کریں۔",errNet:"کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔",terms:"جاری رکھ کر آپ ہماری شرائط اور رازداری کی پالیسی سے اتفاق کرتے ہیں۔"},
+bn:{name:"বাংলা",title:"HSTAR-এ স্বাগতম",sub:"সাইন ইন করুন বা নতুন অ্যাকাউন্ট খুলুন",google:"Google দিয়ে চালিয়ে যান",or:"অথবা",emailLabel:"ইমেল ঠিকানা",emailPh:"you@example.com",cont:"ইমেল দিয়ে চালিয়ে যান",codeTitle:"আপনার ইমেল দেখুন",codeSub:"আমরা ৬ সংখ্যার একটি কোড পাঠিয়েছি:",verify:"যাচাই করে চালিয়ে যান",resend:"কোড আবার পাঠান",resendIn:"{s} সেকেন্ডে আবার পাঠান",change:"অন্য ইমেল ব্যবহার করুন",errEmail:"অনুগ্রহ করে সঠিক ইমেল ঠিকানা দিন।",errCode:"কোডটি সঠিক নয়। আবার চেষ্টা করুন।",errNet:"কিছু ভুল হয়েছে। আবার চেষ্টা করুন।",terms:"চালিয়ে গেলে আপনি আমাদের শর্তাবলী ও গোপনীয়তা নীতিতে সম্মত হচ্ছেন।"},
+gu:{name:"ગુજરાતી",title:"HSTAR માં આપનું સ્વાગત છે",sub:"સાઇન ઇન કરો અથવા નવું ખાતું બનાવો",google:"Google સાથે ચાલુ રાખો",or:"અથવા",emailLabel:"ઇમેઇલ સરનામું",emailPh:"you@example.com",cont:"ઇમેઇલ સાથે ચાલુ રાખો",codeTitle:"તમારું ઇમેઇલ તપાસો",codeSub:"અમે 6 અંકનો કોડ મોકલ્યો છે:",verify:"ચકાસો અને ચાલુ રાખો",resend:"કોડ ફરીથી મોકલો",resendIn:"{s} સેકન્ડમાં ફરીથી મોકલો",change:"બીજું ઇમેઇલ વાપરો",errEmail:"કૃપા કરીને સાચું ઇમેઇલ સરનામું દાખલ કરો.",errCode:"આ કોડ સાચો નથી. ફરી પ્રયાસ કરો.",errNet:"કંઈક ખોટું થયું. ફરી પ્રયાસ કરો.",terms:"ચાલુ રાખીને તમે અમારી શરતો અને ગોપનીયતા નીતિ સાથે સંમત થાઓ છો."},
+mr:{name:"मराठी",title:"HSTAR मध्ये आपले स्वागत आहे",sub:"साइन इन करा किंवा नवीन खाते तयार करा",google:"Google सह सुरू ठेवा",or:"किंवा",emailLabel:"ईमेल पत्ता",emailPh:"you@example.com",cont:"ईमेलसह सुरू ठेवा",codeTitle:"तुमचा ईमेल तपासा",codeSub:"आम्ही 6 अंकी कोड पाठवला आहे:",verify:"पडताळा आणि सुरू ठेवा",resend:"कोड पुन्हा पाठवा",resendIn:"{s} सेकंदात पुन्हा पाठवा",change:"दुसरा ईमेल वापरा",errEmail:"कृपया योग्य ईमेल पत्ता टाका.",errCode:"हा कोड बरोबर नाही. पुन्हा प्रयत्न करा.",errNet:"काहीतरी चूक झाली. पुन्हा प्रयत्न करा.",terms:"पुढे जाऊन तुम्ही आमच्या अटी आणि गोपनीयता धोरणाशी सहमत होता."},
+ta:{name:"தமிழ்",title:"HSTAR-க்கு வரவேற்கிறோம்",sub:"உள்நுழையவும் அல்லது புதிய கணக்கை உருவாக்கவும்",google:"Google மூலம் தொடரவும்",or:"அல்லது",emailLabel:"மின்னஞ்சல் முகவரி",emailPh:"you@example.com",cont:"மின்னஞ்சலுடன் தொடரவும்",codeTitle:"உங்கள் மின்னஞ்சலைப் பார்க்கவும்",codeSub:"6 இலக்கக் குறியீட்டை அனுப்பியுள்ளோம்:",verify:"சரிபார்த்துத் தொடரவும்",resend:"குறியீட்டை மீண்டும் அனுப்பு",resendIn:"{s} வினாடிகளில் மீண்டும் அனுப்பலாம்",change:"வேறு மின்னஞ்சலைப் பயன்படுத்தவும்",errEmail:"சரியான மின்னஞ்சல் முகவரியை உள்ளிடவும்.",errCode:"இந்தக் குறியீடு சரியில்லை. மீண்டும் முயலவும்.",errNet:"ஏதோ தவறு நடந்தது. மீண்டும் முயலவும்.",terms:"தொடர்வதன் மூலம் எங்கள் விதிமுறைகள் மற்றும் தனியுரிமைக் கொள்கையை ஏற்கிறீர்கள்."},
+te:{name:"తెలుగు",title:"HSTAR కి స్వాగతం",sub:"సైన్ ఇన్ చేయండి లేదా కొత్త ఖాతా సృష్టించండి",google:"Googleతో కొనసాగించండి",or:"లేదా",emailLabel:"ఈమెయిల్ చిరునామా",emailPh:"you@example.com",cont:"ఈమెయిల్‌తో కొనసాగించండి",codeTitle:"మీ ఈమెయిల్ చూడండి",codeSub:"మేము 6 అంకెల కోడ్ పంపాము:",verify:"ధృవీకరించి కొనసాగించండి",resend:"కోడ్‌ను మళ్ళీ పంపండి",resendIn:"{s} సెకన్లలో మళ్ళీ పంపండి",change:"వేరే ఈమెయిల్ వాడండి",errEmail:"దయచేసి సరైన ఈమెయిల్ చిరునామా నమోదు చేయండి.",errCode:"ఈ కోడ్ సరైనది కాదు. మళ్ళీ ప్రయత్నించండి.",errNet:"ఏదో తప్పు జరిగింది. మళ్ళీ ప్రయత్నించండి.",terms:"కొనసాగడం ద్వారా మీరు మా నిబంధనలు మరియు గోప్యతా విధానానికి అంగీకరిస్తున్నారు."},
+kn:{name:"ಕನ್ನಡ",title:"HSTAR ಗೆ ಸ್ವಾಗತ",sub:"ಸೈನ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ಹೊಸ ಖಾತೆ ರಚಿಸಿ",google:"Google ಮೂಲಕ ಮುಂದುವರಿಸಿ",or:"ಅಥವಾ",emailLabel:"ಇಮೇಲ್ ವಿಳಾಸ",emailPh:"you@example.com",cont:"ಇಮೇಲ್‌ನೊಂದಿಗೆ ಮುಂದುವರಿಸಿ",codeTitle:"ನಿಮ್ಮ ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ",codeSub:"ನಾವು 6 ಅಂಕೆಗಳ ಕೋಡ್ ಕಳುಹಿಸಿದ್ದೇವೆ:",verify:"ಪರಿಶೀಲಿಸಿ ಮುಂದುವರಿಸಿ",resend:"ಕೋಡ್ ಮತ್ತೆ ಕಳುಹಿಸಿ",resendIn:"{s} ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮತ್ತೆ ಕಳುಹಿಸಿ",change:"ಬೇರೆ ಇಮೇಲ್ ಬಳಸಿ",errEmail:"ದಯವಿಟ್ಟು ಸರಿಯಾದ ಇಮೇಲ್ ವಿಳಾಸ ನಮೂದಿಸಿ.",errCode:"ಈ ಕೋಡ್ ಸರಿಯಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",errNet:"ಏನೋ ತಪ್ಪಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",terms:"ಮುಂದುವರಿಯುವ ಮೂಲಕ ನೀವು ನಮ್ಮ ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತಾ ನೀತಿಗೆ ಒಪ್ಪುತ್ತೀರಿ."},
+ml:{name:"മലയാളം",title:"HSTAR-ലേക്ക് സ്വാഗതം",sub:"സൈൻ ഇൻ ചെയ്യുക അല്ലെങ്കിൽ പുതിയ അക്കൗണ്ട് സൃഷ്ടിക്കുക",google:"Google ഉപയോഗിച്ച് തുടരുക",or:"അല്ലെങ്കിൽ",emailLabel:"ഇമെയിൽ വിലാസം",emailPh:"you@example.com",cont:"ഇമെയിൽ ഉപയോഗിച്ച് തുടരുക",codeTitle:"നിങ്ങളുടെ ഇമെയിൽ പരിശോധിക്കുക",codeSub:"ഞങ്ങൾ 6 അക്ക കോഡ് അയച്ചിട്ടുണ്ട്:",verify:"സ്ഥിരീകരിച്ച് തുടരുക",resend:"കോഡ് വീണ്ടും അയയ്ക്കുക",resendIn:"{s} സെക്കൻഡിൽ വീണ്ടും അയയ്ക്കാം",change:"മറ്റൊരു ഇമെയിൽ ഉപയോഗിക്കുക",errEmail:"ശരിയായ ഇമെയിൽ വിലാസം നൽകുക.",errCode:"ഈ കോഡ് ശരിയല്ല. വീണ്ടും ശ്രമിക്കുക.",errNet:"എന്തോ പിഴവ് സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക.",terms:"തുടരുന്നതിലൂടെ നിങ്ങൾ ഞങ്ങളുടെ നിബന്ധനകളും സ്വകാര്യതാ നയവും അംഗീകരിക്കുന്നു."},
+es:{name:"Español",title:"Te damos la bienvenida a HSTAR",sub:"Inicia sesión o crea tu cuenta",google:"Continuar con Google",or:"o",emailLabel:"Correo electrónico",emailPh:"tu@ejemplo.com",cont:"Continuar con el correo",codeTitle:"Revisa tu correo",codeSub:"Enviamos un código de 6 dígitos a",verify:"Verificar y continuar",resend:"Reenviar código",resendIn:"Reenviar código en {s} s",change:"Usar otro correo",errEmail:"Introduce un correo electrónico válido.",errCode:"Ese código no es válido. Inténtalo de nuevo.",errNet:"Algo salió mal. Inténtalo de nuevo.",terms:"Al continuar, aceptas nuestros Términos y la Política de privacidad."},
+fr:{name:"Français",title:"Bienvenue sur HSTAR",sub:"Connectez-vous ou créez votre compte",google:"Continuer avec Google",or:"ou",emailLabel:"Adresse e-mail",emailPh:"vous@exemple.com",cont:"Continuer avec l'e-mail",codeTitle:"Vérifiez votre e-mail",codeSub:"Nous avons envoyé un code à 6 chiffres à",verify:"Vérifier et continuer",resend:"Renvoyer le code",resendIn:"Renvoyer le code dans {s} s",change:"Utiliser une autre adresse",errEmail:"Veuillez saisir une adresse e-mail valide.",errCode:"Ce code n'est pas valide. Veuillez réessayer.",errNet:"Une erreur s'est produite. Veuillez réessayer.",terms:"En continuant, vous acceptez nos Conditions et notre Politique de confidentialité."},
+de:{name:"Deutsch",title:"Willkommen bei HSTAR",sub:"Melde dich an oder erstelle dein Konto",google:"Weiter mit Google",or:"oder",emailLabel:"E-Mail-Adresse",emailPh:"du@beispiel.de",cont:"Weiter mit E-Mail",codeTitle:"Prüfe dein Postfach",codeSub:"Wir haben einen 6-stelligen Code gesendet an",verify:"Bestätigen und fortfahren",resend:"Code erneut senden",resendIn:"Code erneut senden in {s} s",change:"Andere E-Mail verwenden",errEmail:"Bitte gib eine gültige E-Mail-Adresse ein.",errCode:"Dieser Code ist ungültig. Bitte versuche es erneut.",errNet:"Etwas ist schiefgelaufen. Bitte versuche es erneut.",terms:"Wenn du fortfährst, stimmst du unseren Nutzungsbedingungen und der Datenschutzerklärung zu."},
+pt:{name:"Português",title:"Bem-vindo ao HSTAR",sub:"Entre ou crie sua conta",google:"Continuar com o Google",or:"ou",emailLabel:"Endereço de e-mail",emailPh:"voce@exemplo.com",cont:"Continuar com e-mail",codeTitle:"Verifique seu e-mail",codeSub:"Enviamos um código de 6 dígitos para",verify:"Verificar e continuar",resend:"Reenviar código",resendIn:"Reenviar código em {s} s",change:"Usar outro e-mail",errEmail:"Digite um endereço de e-mail válido.",errCode:"Esse código não funcionou. Tente novamente.",errNet:"Algo deu errado. Tente novamente.",terms:"Ao continuar, você concorda com nossos Termos e a Política de Privacidade."},
+it:{name:"Italiano",title:"Benvenuto su HSTAR",sub:"Accedi o crea il tuo account",google:"Continua con Google",or:"oppure",emailLabel:"Indirizzo e-mail",emailPh:"tu@esempio.it",cont:"Continua con l'e-mail",codeTitle:"Controlla la tua e-mail",codeSub:"Abbiamo inviato un codice di 6 cifre a",verify:"Verifica e continua",resend:"Invia di nuovo il codice",resendIn:"Invia di nuovo tra {s} s",change:"Usa un'altra e-mail",errEmail:"Inserisci un indirizzo e-mail valido.",errCode:"Questo codice non è valido. Riprova.",errNet:"Qualcosa è andato storto. Riprova.",terms:"Continuando, accetti i nostri Termini e l'Informativa sulla privacy."},
+ja:{name:"日本語",title:"HSTAR へようこそ",sub:"ログインまたはアカウントを作成",google:"Google で続行",or:"または",emailLabel:"メールアドレス",emailPh:"you@example.com",cont:"メールで続行",codeTitle:"メールをご確認ください",codeSub:"6桁のコードを送信しました:",verify:"確認して続行",resend:"コードを再送信",resendIn:"{s}秒後に再送信できます",change:"別のメールアドレスを使う",errEmail:"有効なメールアドレスを入力してください。",errCode:"コードが正しくありません。もう一度お試しください。",errNet:"問題が発生しました。もう一度お試しください。",terms:"続行すると、利用規約とプライバシーポリシーに同意したことになります。"},
+ko:{name:"한국어",title:"HSTAR에 오신 것을 환영합니다",sub:"로그인하거나 계정을 만드세요",google:"Google로 계속하기",or:"또는",emailLabel:"이메일 주소",emailPh:"you@example.com",cont:"이메일로 계속하기",codeTitle:"이메일을 확인하세요",codeSub:"6자리 코드를 보냈습니다:",verify:"확인하고 계속하기",resend:"코드 다시 보내기",resendIn:"{s}초 후 다시 보내기",change:"다른 이메일 사용",errEmail:"올바른 이메일 주소를 입력하세요.",errCode:"코드가 올바르지 않습니다. 다시 시도하세요.",errNet:"문제가 발생했습니다. 다시 시도하세요.",terms:"계속하면 이용약관 및 개인정보 처리방침에 동의하는 것으로 간주됩니다."},
+zh:{name:"中文",title:"欢迎使用 HSTAR",sub:"登录或创建账号",google:"使用 Google 继续",or:"或",emailLabel:"电子邮箱",emailPh:"you@example.com",cont:"使用邮箱继续",codeTitle:"请查收邮件",codeSub:"我们已发送 6 位验证码至:",verify:"验证并继续",resend:"重新发送验证码",resendIn:"{s} 秒后可重新发送",change:"使用其他邮箱",errEmail:"请输入有效的电子邮箱。",errCode:"验证码不正确，请重试。",errNet:"出了点问题，请重试。",terms:"继续即表示你同意我们的服务条款和隐私政策。"},
+ar:{name:"العربية",rtl:1,title:"مرحبًا بك في HSTAR",sub:"سجّل الدخول أو أنشئ حسابك",google:"المتابعة باستخدام Google",or:"أو",emailLabel:"البريد الإلكتروني",emailPh:"you@example.com",cont:"المتابعة بالبريد الإلكتروني",codeTitle:"تحقق من بريدك الإلكتروني",codeSub:"أرسلنا رمزًا من 6 أرقام إلى",verify:"تحقق وتابع",resend:"إعادة إرسال الرمز",resendIn:"إعادة الإرسال خلال {s} ث",change:"استخدام بريد آخر",errEmail:"يُرجى إدخال بريد إلكتروني صالح.",errCode:"الرمز غير صحيح. حاول مرة أخرى.",errNet:"حدث خطأ ما. حاول مرة أخرى.",terms:"بالمتابعة، فإنك توافق على شروطنا وسياسة الخصوصية."},
+ru:{name:"Русский",title:"Добро пожаловать в HSTAR",sub:"Войдите или создайте аккаунт",google:"Продолжить с Google",or:"или",emailLabel:"Адрес электронной почты",emailPh:"you@example.com",cont:"Продолжить по почте",codeTitle:"Проверьте почту",codeSub:"Мы отправили 6-значный код на",verify:"Подтвердить и продолжить",resend:"Отправить код ещё раз",resendIn:"Повторная отправка через {s} с",change:"Использовать другую почту",errEmail:"Введите корректный адрес электронной почты.",errCode:"Неверный код. Попробуйте ещё раз.",errNet:"Что-то пошло не так. Попробуйте ещё раз.",terms:"Продолжая, вы соглашаетесь с Условиями и Политикой конфиденциальности."},
+tr:{name:"Türkçe",title:"HSTAR'a hoş geldiniz",sub:"Giriş yapın veya hesap oluşturun",google:"Google ile devam et",or:"veya",emailLabel:"E-posta adresi",emailPh:"siz@ornek.com",cont:"E-posta ile devam et",codeTitle:"E-postanızı kontrol edin",codeSub:"6 haneli bir kod gönderdik:",verify:"Doğrula ve devam et",resend:"Kodu yeniden gönder",resendIn:"{s} sn sonra yeniden gönder",change:"Başka bir e-posta kullan",errEmail:"Lütfen geçerli bir e-posta adresi girin.",errCode:"Bu kod geçerli değil. Lütfen tekrar deneyin.",errNet:"Bir şeyler ters gitti. Lütfen tekrar deneyin.",terms:"Devam ederek Şartlarımızı ve Gizlilik Politikamızı kabul etmiş olursunuz."},
+id:{name:"Bahasa Indonesia",title:"Selamat datang di HSTAR",sub:"Masuk atau buat akun Anda",google:"Lanjutkan dengan Google",or:"atau",emailLabel:"Alamat email",emailPh:"anda@contoh.com",cont:"Lanjutkan dengan email",codeTitle:"Periksa email Anda",codeSub:"Kami mengirim kode 6 digit ke",verify:"Verifikasi dan lanjutkan",resend:"Kirim ulang kode",resendIn:"Kirim ulang kode dalam {s} dtk",change:"Gunakan email lain",errEmail:"Masukkan alamat email yang valid.",errCode:"Kode tidak valid. Silakan coba lagi.",errNet:"Terjadi kesalahan. Silakan coba lagi.",terms:"Dengan melanjutkan, Anda menyetujui Ketentuan dan Kebijakan Privasi kami."},
+vi:{name:"Tiếng Việt",title:"Chào mừng đến với HSTAR",sub:"Đăng nhập hoặc tạo tài khoản",google:"Tiếp tục với Google",or:"hoặc",emailLabel:"Địa chỉ email",emailPh:"ban@vidu.com",cont:"Tiếp tục với email",codeTitle:"Kiểm tra email của bạn",codeSub:"Chúng tôi đã gửi mã 6 chữ số tới",verify:"Xác minh và tiếp tục",resend:"Gửi lại mã",resendIn:"Gửi lại mã sau {s} giây",change:"Dùng email khác",errEmail:"Vui lòng nhập địa chỉ email hợp lệ.",errCode:"Mã không đúng. Vui lòng thử lại.",errNet:"Đã xảy ra lỗi. Vui lòng thử lại.",terms:"Khi tiếp tục, bạn đồng ý với Điều khoản và Chính sách quyền riêng tư của chúng tôi."},
+th:{name:"ไทย",title:"ยินดีต้อนรับสู่ HSTAR",sub:"ลงชื่อเข้าใช้หรือสร้างบัญชี",google:"ดำเนินการต่อด้วย Google",or:"หรือ",emailLabel:"ที่อยู่อีเมล",emailPh:"you@example.com",cont:"ดำเนินการต่อด้วยอีเมล",codeTitle:"ตรวจสอบอีเมลของคุณ",codeSub:"เราส่งรหัส 6 หลักไปที่",verify:"ยืนยันและดำเนินการต่อ",resend:"ส่งรหัสอีกครั้ง",resendIn:"ส่งอีกครั้งใน {s} วินาที",change:"ใช้อีเมลอื่น",errEmail:"โปรดกรอกอีเมลที่ถูกต้อง",errCode:"รหัสไม่ถูกต้อง โปรดลองอีกครั้ง",errNet:"เกิดข้อผิดพลาด โปรดลองอีกครั้ง",terms:"การดำเนินการต่อถือว่าคุณยอมรับข้อกำหนดและนโยบายความเป็นส่วนตัวของเรา"},
+nl:{name:"Nederlands",title:"Welkom bij HSTAR",sub:"Log in of maak een account aan",google:"Doorgaan met Google",or:"of",emailLabel:"E-mailadres",emailPh:"jij@voorbeeld.nl",cont:"Doorgaan met e-mail",codeTitle:"Controleer je e-mail",codeSub:"We hebben een code van 6 cijfers gestuurd naar",verify:"Bevestigen en doorgaan",resend:"Code opnieuw verzenden",resendIn:"Opnieuw verzenden over {s} s",change:"Ander e-mailadres gebruiken",errEmail:"Voer een geldig e-mailadres in.",errCode:"Deze code is ongeldig. Probeer het opnieuw.",errNet:"Er ging iets mis. Probeer het opnieuw.",terms:"Door verder te gaan ga je akkoord met onze Voorwaarden en het Privacybeleid."},
+pl:{name:"Polski",title:"Witaj w HSTAR",sub:"Zaloguj się lub utwórz konto",google:"Kontynuuj przez Google",or:"lub",emailLabel:"Adres e-mail",emailPh:"ty@przyklad.pl",cont:"Kontynuuj przez e-mail",codeTitle:"Sprawdź swoją pocztę",codeSub:"Wysłaliśmy 6-cyfrowy kod na adres",verify:"Zweryfikuj i kontynuuj",resend:"Wyślij kod ponownie",resendIn:"Wyślij ponownie za {s} s",change:"Użyj innego adresu e-mail",errEmail:"Wpisz prawidłowy adres e-mail.",errCode:"Ten kod jest nieprawidłowy. Spróbuj ponownie.",errNet:"Coś poszło nie tak. Spróbuj ponownie.",terms:"Kontynuując, akceptujesz nasz Regulamin i Politykę prywatności."}
 };
-const $ = (id) => document.getElementById(id);
-let lang = "en"; try { lang = localStorage.getItem("lang") === "pa" ? "pa" : "en"; } catch (e) {}
-const next = (() => { const n = new URLSearchParams(location.search).get("next") || "/"; return /^[a-z0-9-]+\.html$/i.test(n) ? n : "/"; })();
-let email = "", timer = null, busy = false;
+const T2 = {
+  en:{didYou:"Did you mean",termsLink:"Terms",privacyLink:"Privacy"},
+  pa:{didYou:"ਕੀ ਤੁਹਾਡਾ ਮਤਲਬ ਹੈ",termsLink:"ਸ਼ਰਤਾਂ",privacyLink:"ਗੋਪਨੀਯਤਾ"},
+  hi:{didYou:"क्या आपका मतलब है",termsLink:"शर्तें",privacyLink:"गोपनीयता"}
+};
+Object.keys(T2).forEach((c)=>Object.assign(STR[c],T2[c]));
+const FIX={"gmial.com":"gmail.com","gmai.com":"gmail.com","gamil.com":"gmail.com","gmail.con":"gmail.com","gmail.co":"gmail.com","gnail.com":"gmail.com","gmaill.com":"gmail.com","yahooo.com":"yahoo.com","yaho.com":"yahoo.com","yahoo.con":"yahoo.com","hotmial.com":"hotmail.com","hotmail.con":"hotmail.com","outlok.com":"outlook.com","outlook.con":"outlook.com"};
+
+const $ = (s) => document.querySelector(s);
+let lang = "en", email = "", timer = null, left = 0, LANGS = [], busy = false;
+
+const next = (() => {
+  try { const n = new URLSearchParams(location.search).get("next") || "/";
+    if (/^[a-z0-9-]+\.html$/i.test(n)) return n;
+    if (n.startsWith("/") && !n.startsWith("//") && !n.startsWith("/\\")) return n; } catch (e) {}
+  return "/";
+})();
 const done = () => location.replace(next);
-const showErr = (m) => { $("err").textContent = m; $("err").hidden = false; };
-const clearErr = () => { $("err").hidden = true; document.querySelectorAll(".bad").forEach((x) => x.classList.remove("bad")); };
-const boxes = () => [...document.querySelectorAll("#otp input")];
-const codeVal = () => boxes().map((b) => b.value).join("");
-function busyBtn(btn, on, label) { btn.disabled = on; btn.classList.toggle("busy", on); if (!on && label) btn.textContent = label; }
-
-function setLang(l, save) {
-  lang = l; document.documentElement.lang = l === "pa" ? "pa" : "en";
-  document.querySelectorAll("[data-t]").forEach((el) => {
-    if (el.id === "resendBtn" && el.disabled) return;
-    const v = T[l][el.dataset.t]; if (v == null) return;
-    if (/<\w/.test(v)) el.innerHTML = v; else el.textContent = v;
-  });
-  document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
-  if (email) $("sentMsg").textContent = T[l].sent + email;
-  if (save) { try { localStorage.setItem("lang", l); } catch (e) {} drawGoogle(); }
+const ui = () => (STR[lang] ? lang : "en");
+function t(k, v) {
+  let s = (STR[ui()] && STR[ui()][k]) || STR.en[k] || k;
+  if (v) for (const x in v) s = s.replace("{" + x + "}", v[x]);
+  return s;
 }
-document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang, true)));
+const isRtl = () => !!(STR[ui()] && STR[ui()].rtl) || !!((LANGS.find((l) => l.c === lang) || {}).rtl && !STR[lang]);
 
+function savedLang() {
+  try { const s = localStorage.getItem("lang2"); if (s) return s; const o = localStorage.getItem("lang"); if (o === "pa") return "pa"; } catch (e) {}
+  const list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+  for (const l of list) { const c = String(l).toLowerCase().split("-")[0]; if (STR[c]) return c; }
+  return "en";
+}
+function applyLang(save) {
+  const h = document.documentElement;
+  h.lang = lang; h.dir = isRtl() ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+  $("#lang").value = lang;
+  $("#codes").setAttribute("aria-label", t("codeTitle"));
+  paintResend();
+  if (save) { try { localStorage.setItem("lang2", lang); localStorage.setItem("lang", lang === "pa" ? "pa" : "en"); } catch (e) {} drawGoogle(); }
+}
+
+function setLoading(btn, on) { btn.disabled = on; btn.classList.toggle("loading", on); }
 async function post(url, body) {
   try {
-    const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: JSON.stringify(body) });
     const d = await r.json().catch(() => ({}));
-    return { ok: r.ok, d };
-  } catch (e) { return { ok: false, d: { error: T[lang].net } }; }
+    return { ok: r.ok, status: r.status, d };
+  } catch (e) { return { ok: false, status: 0, d: {} }; }
+}
+const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+const srvLang = () => (lang === "pa" ? "pa" : "en");
+function failText(r, kind) {
+  if (r.status === 400 && kind === "send") return t("errEmail");
+  if (r.status === 401) return t("errCode");
+  if (r.status === 400 && kind === "verify") return r.d && r.d.error && ui() === "en" ? r.d.error : t("errCode");
+  if (ui() === "en" && r.d && r.d.error) return r.d.error;   // exact server text (limits, setup help)
+  return t("errNet");
 }
 
-function cooldown(sec) {
-  clearInterval(timer);
-  const b = $("resendBtn"); b.disabled = true;
-  const tick = () => { if (sec <= 0) { clearInterval(timer); b.disabled = false; b.textContent = T[lang].resend; return; } b.textContent = T[lang].wait + sec + "s"; sec--; };
-  tick(); timer = setInterval(tick, 1000);
+/* six code boxes */
+const codeBox = $("#codes");
+for (let i = 0; i < 6; i++) {
+  const inp = document.createElement("input");
+  inp.type = "text"; inp.inputMode = "numeric"; inp.maxLength = 1;
+  inp.autocomplete = i === 0 ? "one-time-code" : "off";
+  inp.setAttribute("aria-label", (i + 1) + " / 6");
+  codeBox.appendChild(inp);
 }
-
-// Typo help for common mail domains.
-const FIX = { "gmial.com": "gmail.com", "gmai.com": "gmail.com", "gamil.com": "gmail.com", "gmail.con": "gmail.com", "gmail.co": "gmail.com", "gnail.com": "gmail.com", "gmaill.com": "gmail.com", "yahooo.com": "yahoo.com", "yaho.com": "yahoo.com", "yahoo.con": "yahoo.com", "hotmial.com": "hotmail.com", "hotmail.con": "hotmail.com", "outlok.com": "outlook.com", "outlook.con": "outlook.com" };
-function suggest() {
-  const v = $("email").value.trim().toLowerCase(), at = v.lastIndexOf("@");
-  const fix = at > 0 && FIX[v.slice(at + 1)];
-  $("sugg").hidden = !fix;
-  if (fix) { $("suggBtn").textContent = v.slice(0, at + 1) + fix; }
+const boxes = [...codeBox.children];
+const getCode = () => boxes.map((b) => b.value).join("");
+function fillFrom(i, digits) {
+  let j = digits.length >= 6 ? 0 : i;
+  for (const ch of digits.slice(0, 6 - j)) boxes[j++].value = ch;
+  boxes[Math.min(j, 5)].focus();
+  if (getCode().length === 6) submitCode();
 }
-$("email").addEventListener("input", () => { clearErr(); suggest(); });
-$("email").addEventListener("blur", suggest);
-$("suggBtn").addEventListener("click", () => { $("email").value = $("suggBtn").textContent; $("sugg").hidden = true; $("email").focus(); });
-
-async function sendCode() {
-  if (busy) return;
-  clearErr();
-  const v = $("email").value.trim().toLowerCase();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { $("email").classList.add("bad"); $("email").focus(); return showErr(T[lang].bad); }
-  busy = true; busyBtn($("sendBtn"), true);
-  const { ok, d } = await post("api/auth/email/send", { email: v, lang });
-  busy = false; busyBtn($("sendBtn"), false);
-  if (!ok) { if (d.wait && email === v) cooldown(d.wait); return showErr(d.error || T[lang].net); }
-  email = v;
-  $("sentMsg").textContent = T[lang].sent + email;
-  $("emailForm").hidden = true; $("codeForm").hidden = false; $("sugg").hidden = true;
-  boxes().forEach((b) => (b.value = "")); boxes()[0].focus();
-  cooldown(60);
-}
-$("emailForm").addEventListener("submit", (e) => { e.preventDefault(); sendCode(); });
-$("resendBtn").addEventListener("click", () => { if (!$("resendBtn").disabled) { $("email").value = email; sendCode(); } });
-$("changeBtn").addEventListener("click", () => { clearErr(); clearInterval(timer); email = ""; $("codeForm").hidden = true; $("emailForm").hidden = false; $("email").focus(); });
-
-async function verify() {
-  if (busy) return;
-  clearErr();
-  const code = codeVal();
-  if (code.length !== 6) { showErr(T[lang].badCode); return boxes().find((b) => !b.value)?.focus(); }
-  busy = true; busyBtn($("verifyBtn"), true);
-  const { ok, d } = await post("api/auth/email/verify", { email, code });
-  if (ok) return done();
-  busy = false; busyBtn($("verifyBtn"), false);
-  showErr(d.error || T[lang].net);
-  boxes().forEach((b) => b.classList.add("bad"));
-  $("otp").classList.remove("shake"); void $("otp").offsetWidth; $("otp").classList.add("shake");
-  boxes().forEach((b) => (b.value = "")); boxes()[0].focus();
-}
-$("codeForm").addEventListener("submit", (e) => { e.preventDefault(); verify(); });
-
-// Six code boxes: type, delete, arrow keys, paste, and one-tap autofill from SMS/email all work.
-boxes().forEach((b, i, all) => {
+boxes.forEach((b, i) => {
   b.addEventListener("input", () => {
-    clearErr();
-    const d = b.value.replace(/\D/g, "");
-    if (d.length > 1) { fill(d, i); return; }       // autofill or fast typing put several digits in one box
-    b.value = d;
-    if (d && all[i + 1]) all[i + 1].focus();
-    if (codeVal().length === 6) verify();
+    $("#msg2").textContent = ""; boxes.forEach((x) => x.classList.remove("bad"));
+    const d = b.value.replace(/\D/g, ""); b.value = "";
+    if (d) fillFrom(i, d);
   });
   b.addEventListener("keydown", (e) => {
-    if (e.key === "Backspace" && !b.value && all[i - 1]) { all[i - 1].value = ""; all[i - 1].focus(); e.preventDefault(); }
-    else if (e.key === "ArrowLeft" && all[i - 1]) { all[i - 1].focus(); e.preventDefault(); }
-    else if (e.key === "ArrowRight" && all[i + 1]) { all[i + 1].focus(); e.preventDefault(); }
+    if (e.key === "Backspace" && !b.value && i > 0) { boxes[i - 1].value = ""; boxes[i - 1].focus(); e.preventDefault(); }
+    if (e.key === "ArrowLeft" && i > 0) boxes[i - 1].focus();
+    if (e.key === "ArrowRight" && i < 5) boxes[i + 1].focus();
   });
-  b.addEventListener("paste", (e) => { e.preventDefault(); fill((e.clipboardData || window.clipboardData).getData("text").replace(/\D/g, ""), i); });
+  b.addEventListener("paste", (e) => { e.preventDefault(); const d = ((e.clipboardData || window.clipboardData).getData("text") || "").replace(/\D/g, ""); if (d) fillFrom(0, d); });
   b.addEventListener("focus", () => b.select());
 });
-function fill(digits, from) {
-  const all = boxes(); let j = from;
-  if (digits.length >= 6) j = 0;
-  for (const ch of digits.slice(0, 6 - j)) { all[j++].value = ch; }
-  (all[Math.min(j, 5)]).focus();
-  if (codeVal().length === 6) verify();
+
+function paintResend() {
+  const b = $("#resend");
+  if (left > 0) { b.disabled = true; b.textContent = t("resendIn", { s: left }); } else { b.disabled = false; b.textContent = t("resend"); }
+}
+function startTimer(sec) {
+  clearInterval(timer); left = sec; paintResend();
+  timer = setInterval(() => { left--; paintResend(); if (left <= 0) clearInterval(timer); }, 1000);
 }
 
-function drawGoogle() { PAI.renderButton($("gbtn"), { lang, onSignedIn: done, onError: (m) => { if (!$("gbtn").textContent.includes(m)) showErr(m); } }); }
-setLang(lang, false);
-PAI.load().then((st) => { if (st.user) return done(); drawGoogle(); });
-if (!matchMedia("(pointer:coarse)").matches) $("email").focus({ preventScroll: true });
-</script>
-<script src="/langpick.js" defer></script>
-<script>
-(function(){const L=["Namaste, how can I help?","\u0A38\u0A24 \u0A38\u0A4D\u0A30\u0A40 \u0A05\u0A15\u0A3E\u0A32, \u0A26\u0A71\u0A38\u0A4B \u0A15\u0A40 \u0A2A\u0A41\u0A71\u0A1B\u0A23\u0A3E?","Hello! Ask me anything.","\u0928\u092E\u0938\u094D\u0924\u0947, \u092A\u0942\u091B\u093F\u090F \u0915\u0941\u091B \u092D\u0940"];
-const el=document.getElementById("typed");if(!el)return;
-if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=L[2];return}
-let i=0,j=0,d=1;setInterval(()=>{if(d){el.textContent=L[i].slice(0,++j);if(j>=L[i].length){d=0;j=L[i].length+22}}else{if(j>L[i].length){j--;return}el.textContent=L[i].slice(0,--j);if(j<=0){d=1;i=(i+1)%L.length}}},70)})();
+function suggest() {
+  const v = $("#email").value.trim().toLowerCase(), at = v.lastIndexOf("@");
+  const fix = at > 0 && FIX[v.slice(at + 1)];
+  $("#sugg").hidden = !fix;
+  if (fix) $("#suggBtn").textContent = v.slice(0, at + 1) + fix;
+}
+$("#email").addEventListener("input", () => { $("#msg1").textContent = ""; suggest(); });
+$("#suggBtn").addEventListener("click", () => { $("#email").value = $("#suggBtn").textContent; $("#sugg").hidden = true; $("#email").focus(); });
+
+async function sendCode(isResend) {
+  if (busy) return;
+  const msg = isResend ? $("#msg2") : $("#msg1");
+  msg.textContent = "";
+  const btn = $("#sendBtn");
+  busy = true; if (!isResend) setLoading(btn, true);
+  const r = await post("api/auth/email/send", { email, lang: srvLang() });
+  busy = false; if (!isResend) setLoading(btn, false);
+  if (r.ok) {
+    $("#shown").textContent = email;
+    $("#step1").hidden = true; $("#step2").hidden = false; $("#sugg").hidden = true;
+    boxes.forEach((b) => { b.value = ""; b.classList.remove("bad"); });
+    startTimer(60); boxes[0].focus();
+  } else {
+    if (r.status === 429 && r.d && r.d.wait) { startTimer(r.d.wait); }
+    msg.textContent = failText(r, "send");
+  }
+}
+$("#emailForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const v = $("#email").value.trim().toLowerCase();
+  if (!validEmail(v)) { $("#msg1").textContent = t("errEmail"); $("#email").focus(); return; }
+  email = v; sendCode(false);
+});
+
+let verifying = false;
+async function submitCode() {
+  if (verifying) return;
+  const code = getCode(), msg = $("#msg2");
+  msg.textContent = "";
+  if (code.length < 6) { msg.textContent = t("errCode"); boxes[code.length].focus(); return; }
+  verifying = true;
+  const btn = $("#verifyBtn"); setLoading(btn, true);
+  const r = await post("api/auth/email/verify", { email, code });
+  if (r.ok) return done();
+  verifying = false; setLoading(btn, false);
+  msg.textContent = failText(r, "verify");
+  boxes.forEach((b) => { b.value = ""; b.classList.add("bad"); });
+  codeBox.classList.remove("shake"); void codeBox.offsetWidth; codeBox.classList.add("shake");
+  boxes[0].focus();
+}
+$("#codeForm").addEventListener("submit", (e) => { e.preventDefault(); submitCode(); });
+$("#resend").addEventListener("click", () => { if (left <= 0) { $("#email").value = email; sendCode(true); } });
+$("#change").addEventListener("click", () => {
+  clearInterval(timer); $("#msg2").textContent = "";
+  $("#step2").hidden = true; $("#step1").hidden = false; $("#email").focus();
+});
+
+/* Google: the official button; your server verifies the token at /api/auth/google */
+function drawGoogle() {
+  if (!window.PAI) return;
+  const w = Math.max(200, Math.min(380, ($(".card").clientWidth || 360)));
+  PAI.renderButton($("#gbtn"), { lang: srvLang(), width: w, onSignedIn: done, onError: (m) => { if (!$("#gbtn").textContent.includes(m)) $("#msg1").textContent = m; } });
+}
+
+/* language menu: English and Punjabi first, every other language below */
+function buildMenu() {
+  const sel = $("#lang"); sel.innerHTML = "";
+  const mk = (c, label) => { const o = document.createElement("option"); o.value = c; o.textContent = label; return o; };
+  const main = document.createElement("optgroup"); main.label = "★";
+  main.appendChild(mk("en", "English")); main.appendChild(mk("pa", "ਪੰਜਾਬੀ"));
+  sel.appendChild(main);
+  const all = document.createElement("optgroup"); all.label = "—";
+  const list = LANGS.length ? LANGS : Object.keys(STR).map((c) => ({ c, n: STR[c].name }));
+  list.filter((l) => l.c !== "en" && l.c !== "pa").forEach((l) => all.appendChild(mk(l.c, l.n)));
+  sel.appendChild(all);
+}
+$("#lang").addEventListener("change", (e) => { lang = e.target.value; applyLang(true); });
+
+lang = savedLang();
+buildMenu(); applyLang(false);
+fetch("/langs.json").then((r) => r.json()).then((d) => { LANGS = d.langs || []; buildMenu(); applyLang(false); }).catch(() => {});
+if (window.PAI) PAI.load().then((st) => { if (st.user) return done(); drawGoogle(); });
+if (!matchMedia("(pointer:coarse)").matches) $("#email").focus({ preventScroll: true });
 </script>
 </body>
 </html>
