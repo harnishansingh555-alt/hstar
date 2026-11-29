@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><meta name="robots" content="noindex,follow">
 <meta name="application-name" content="HSTAR"><meta name="apple-mobile-web-app-title" content="HSTAR">
 <meta property="og:site_name" content="HSTAR">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -16,19 +16,25 @@
 <meta name="twitter:title" content="Settings, Help, Privacy & Terms | HSTAR"><meta name="twitter:description" content="HSTAR account settings, language, features, how to use, FAQ, contact, privacy policy and terms of use."><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hstar.chat/og-image.png">
 <meta name="theme-color" content="#FAF9F5">
+<link rel="icon" href="/favicon.ico?v=5" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=5">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=5">
+<link rel="icon" type="image/png" sizes="144x144" href="/favicon-144.png?v=5">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
+<meta name="msapplication-TileColor" content="#FFFFFF">
+<meta name="msapplication-TileImage" content="/mstile-150.png">
+<meta name="msapplication-config" content="/browserconfig.xml">
 <link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
-<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
-<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=3">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Noto+Sans+Gurmukhi:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script>try{if(localStorage.getItem("lang")==="pa")document.documentElement.lang="pa"}catch(e){}</script>
 <script src="/theme-color.js"></script>
-<script src="/theme-toggle.js?v=4"></script>
+<script src="/theme-toggle.js?v=5"></script>
 <link rel="stylesheet" href="/responsive.css">
 <link rel="stylesheet" href="/theme.css?v=3">
 <link rel="stylesheet" href="/settings.css?v=1">
@@ -76,6 +82,12 @@
     <dt><span class="en">Signed in with</span><span class="pa" lang="pa">ਸਾਈਨ ਇਨ ਦਾ ਢੰਗ</span></dt><dd id="method"></dd>
     <dt><span class="en">Member since</span><span class="pa" lang="pa">ਮੈਂਬਰ ਬਣਿਆ</span></dt><dd id="joined"></dd>
   </dl>
+  <div class="sec">
+    <h3><span class="en">Profile photo</span><span class="pa" lang="pa">ਪ੍ਰੋਫ਼ਾਈਲ ਫ਼ੋਟੋ</span></h3>
+    <div class="line"><input type="file" id="photoIn" accept="image/*" hidden><button class="cta light" id="photoBtn" type="button"><span class="en">Change photo</span><span class="pa" lang="pa">ਫ਼ੋਟੋ ਬਦਲੋ</span></button><button class="cta ghost" id="photoDel" type="button"><span class="en">Remove</span><span class="pa" lang="pa">ਹਟਾਓ</span></button></div>
+    <p class="hint"><span class="en">Saved in this browser, so it stays after you sign out and back in.</span><span class="pa" lang="pa">ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੰਭਾਲੀ ਜਾਂਦੀ ਹੈ।</span></p>
+    <div class="msg err" id="photoErr" hidden></div>
+  </div>
   <div class="sec">
     <h3><span class="en">Your name</span><span class="pa" lang="pa">ਤੁਹਾਡਾ ਨਾਮ</span></h3>
     <label for="name"><span class="en">Name shown in hstar</span><span class="pa" lang="pa">hstar ਵਿੱਚ ਦਿਖਾਇਆ ਜਾਣ ਵਾਲਾ ਨਾਮ</span></label>
@@ -322,8 +334,9 @@
     const cur = IDS.find((id) => { const p = $("p-" + id); return p && !p.hidden; });
     if (cur) document.title = tabLabel(cur) + " | " + (lang === "pa" ? "ਸੈਟਿੰਗਾਂ" : "Settings") + " | HSTAR";
     if (!me) return;
-    $("method").textContent = me.method === "email" ? t.email : t.google;
-    $("joined").textContent = me.joined ? new Date(me.joined).toLocaleDateString(lang === "pa" ? "pa-IN" : "en-GB", { day: "numeric", month: "long", year: "numeric" }) : "-";
+    $("method").textContent = me.method === "both" ? t.google + " + " + t.email : me.method === "email" ? t.email : t.google;
+    const jd = PAI.joinedOf(me.email, me.joined);
+    $("joined").textContent = jd ? new Date(jd).toLocaleDateString(lang === "pa" ? "pa-IN" : "en-GB", { day: "numeric", month: "long", year: "numeric" }) : "-";
     const k = me.key, box = $("keyInfo"); box.innerHTML = "";
     if (!k || !k.has) { const p = document.createElement("p"); p.className = "hint"; p.textContent = t.noKey; box.append(p); return; }
     for (const x of [k.prefix + "••••••••", t.chatUse(k.used, k.limit), t.imgUse(k.imageUsed, k.imageLimit)]) {
@@ -369,10 +382,27 @@
     document.querySelectorAll("[data-signedin]").forEach((el) => { el.hidden = signedIn !== true; });
     document.querySelectorAll("[data-signedout]").forEach((el) => { el.hidden = signedIn !== false; });
     if (!me) return;
+    if (me.serverPicture === undefined) { me.serverPicture = me.picture; me.serverName = me.name; }
+    { const l = PAI.getLocal(me.email); me.picture = l.photo || me.serverPicture; me.name = l.name || me.serverName; }
     $("av").innerHTML = ""; $("av").append(PAI.avatar({ name: me.name, email: me.email, picture: me.picture }, "avatar big"));
     $("nm").textContent = me.name; $("em").textContent = me.email; $("name").value = me.name;
     paint();
   }
+  /* profile photo: cropped square, shrunk to 256 px, kept in this browser */
+  $("photoBtn").addEventListener("click", () => $("photoIn").click());
+  $("photoIn").addEventListener("change", () => {
+    const f = $("photoIn").files[0]; $("photoErr").hidden = true; if (!f || !me) return;
+    if (!/^image\//.test(f.type) || f.size > 15e6) { $("photoErr").textContent = lang === "pa" ? "ਕੋਈ ਤਸਵੀਰ ਚੁਣੋ (15 MB ਤੱਕ)।" : "Choose a picture (up to 15 MB)."; $("photoErr").hidden = false; return; }
+    const img = new Image(), url = URL.createObjectURL(f);
+    img.onload = () => {
+      const s = Math.min(img.width, img.height), c = document.createElement("canvas"); c.width = c.height = 256;
+      c.getContext("2d").drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, 256, 256);
+      URL.revokeObjectURL(url); PAI.setLocal(me.email, { photo: c.toDataURL("image/jpeg", 0.85) }); $("photoIn").value = ""; applyAuth();
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); $("photoErr").textContent = lang === "pa" ? "ਇਹ ਤਸਵੀਰ ਨਹੀਂ ਖੁੱਲ੍ਹੀ।" : "That picture could not be opened."; $("photoErr").hidden = false; };
+    img.src = url;
+  });
+  $("photoDel").addEventListener("click", () => { if (me) { PAI.setLocal(me.email, { photo: null }); applyAuth(); } });
   $("saveName").addEventListener("click", async () => {
     $("nameOk").hidden = $("nameErr").hidden = true;
     try {
@@ -380,7 +410,8 @@
       const d = await r.json().catch(() => ({}));
       if (r.status === 401) return location.replace("login.html?next=settings.html");
       if (!r.ok) throw new Error(d.error || T[lang].net);
-      me.name = d.name; applyAuth(); $("nameOk").textContent = T[lang].saved; $("nameOk").hidden = false;
+      PAI.setLocal(me.email, { name: $("name").value.replace(/\s+/g, " ").trim() || null });
+      me.serverName = d.name; me.name = d.name; applyAuth(); $("nameOk").textContent = T[lang].saved; $("nameOk").hidden = false;
     } catch (e) { $("nameErr").textContent = e.message || T[lang].net; $("nameErr").hidden = false; }
   });
   $("out").addEventListener("click", async () => { await PAI.logout(); location.replace("login.html"); });
@@ -390,7 +421,7 @@
     try {
       const r = await fetch("api/account", { method: "DELETE" });
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || T[lang].net);
-      try { google.accounts.id.disableAutoSelect(); } catch (e) {}
+      try { PAI.clearLocal(me.email); } catch (e) {} try { google.accounts.id.disableAutoSelect(); } catch (e) {}
       location.replace("login.html");
     } catch (e) { $("delErr").textContent = e.message || T[lang].net; $("delErr").hidden = false; }
   });

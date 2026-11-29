@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><meta name="robots" content="noindex,follow">
 <meta name="application-name" content="HSTAR"><meta name="apple-mobile-web-app-title" content="HSTAR">
 <meta property="og:site_name" content="HSTAR">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -16,12 +16,18 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:title" content="Sign in to HSTAR: Free AI Chat in 140+ Languages"><meta name="twitter:description" content="HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice."><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hstar.chat/og-image.png">
+<link rel="icon" href="/favicon.ico?v=5" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=5">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=5">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=5">
+<link rel="icon" type="image/png" sizes="144x144" href="/favicon-144.png?v=5">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
+<meta name="msapplication-TileColor" content="#FFFFFF">
+<meta name="msapplication-TileImage" content="/mstile-150.png">
+<meta name="msapplication-config" content="/browserconfig.xml">
 <link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
-<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
-<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=3">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gurmukhi:wght@400;600&family=Noto+Serif+Devanagari:wght@500&family=Noto+Serif+Gurmukhi:wght@500&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -89,6 +95,20 @@ footer .credit{margin-top:2px;font-weight:500}
 .codes input.bad{border-color:var(--err)}
 .shake{animation:shake .4s}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+
+/* ---- professional polish ---- */
+body{background:radial-gradient(1000px 520px at 50% -10%,rgba(59,118,255,.11),transparent 62%),radial-gradient(760px 420px at 105% 105%,rgba(189,91,59,.08),transparent 60%),var(--bg)}
+.card{max-width:440px;background:#fff;border:1px solid #E8E5DB;border-radius:26px;padding:38px 34px 32px;box-shadow:0 1px 2px rgba(31,30,29,.05),0 24px 60px -18px rgba(31,30,29,.18);animation:cardin .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes cardin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(26px,5.6vw,32px);letter-spacing:-.018em}
+.sub{margin-bottom:26px;font-size:15.5px}
+.btn{height:50px;border-radius:13px}
+.google{box-shadow:0 1px 2px rgba(31,30,29,.06)}
+.primary{background:linear-gradient(180deg,#C8623F,#B3543A);box-shadow:0 6px 16px -6px rgba(189,91,59,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+.primary:hover{background:linear-gradient(180deg,#BD5B3B,#A94E31)}
+input[type=email],input[type=text],input[type=tel],input[inputmode]{border-radius:13px}
+@media (max-width:520px){main{padding:4px 14px 20px;align-items:flex-start}.card{padding:30px 20px 24px;border-radius:22px;margin-top:10px}}
+@media (prefers-color-scheme:dark){}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hstar.chat/#website","name":"HSTAR","alternateName":["hstar","Hstar","HSTAR AI","hstar.chat"],"description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","url":"https://hstar.chat/","inLanguage":["en","pa","hi"],"publisher":{"@id":"https://hstar.chat/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hstar.chat/#org","name":"HSTAR","url":"https://hstar.chat/","logo":{"@type":"ImageObject","url":"https://hstar.chat/logo-512.png","width":512,"height":512},"image":"https://hstar.chat/og-image.png","description":"HSTAR is a free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Ask anything, create images from text, speak live by voice.","sameAs":["https://www.instagram.com/punjab_ai1019","https://youtube.com/@punjab-ai-xyz","https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr"]}</script>
@@ -104,7 +124,7 @@ footer .credit{margin-top:2px;font-weight:500}
 
 <main>
   <div class="card">
-    <div class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="HStar">
+    <div class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="hstar">
   <defs>
     <linearGradient id="lgstem" gradientUnits="userSpaceOnUse" x1="150" y1="90" x2="360" y2="420">
       <stop offset="0" stop-color="#8DBBFF"/>

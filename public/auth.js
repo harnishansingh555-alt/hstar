@@ -24,6 +24,31 @@ window.PAI = (() => {
   // Language code for Google's sign-in button.
   function gsiLocale() { const c = lc(); return c === "pa-Arab" ? "pa" : c; }
 
+  // Profile kept in this browser (name, photo, first-seen date), so it survives server restarts.
+  const PK = (e) => "hstar:profile:" + String(e || "").toLowerCase();
+  function getLocal(email) { try { return JSON.parse(localStorage.getItem(PK(email)) || "{}") || {}; } catch (e) { return {}; } }
+  function setLocal(email, patch) {
+    const p = Object.assign(getLocal(email), patch);
+    for (const k of Object.keys(p)) if (p[k] == null) delete p[k];
+    try { localStorage.setItem(PK(email), JSON.stringify(p)); } catch (e) {}
+    return p;
+  }
+  function merge(u) {
+    if (!u || !u.email) return u;
+    const l = getLocal(u.email);
+    if (!l.joined) setLocal(u.email, { joined: new Date().toISOString() });
+    return Object.assign({}, u, { name: l.name || u.name, picture: l.photo || u.picture });
+  }
+  // The earliest date we know of, from this browser or the server.
+  function joinedOf(email, serverJoined) {
+    const a = Date.parse(getLocal(email).joined || ""), b = Date.parse(serverJoined || "");
+    const best = [a, b].filter((x) => x > 0).sort((x, y) => x - y)[0];
+    if (!best) return null;
+    if (!(a <= best)) setLocal(email, { joined: new Date(best).toISOString() });
+    return new Date(best).toISOString();
+  }
+  function clearLocal(email) { try { localStorage.removeItem(PK(email)); } catch (e) {} }
+
   async function load() {
     if (state.ready) return state.ready;
     state.ready = (async () => {
@@ -33,7 +58,7 @@ window.PAI = (() => {
           fetch("api/me").then((r) => r.json())
         ]);
         state.clientId = cfg.googleClientId || null;
-        state.user = me.user || null;
+        state.user = merge(me.user || null);
       } catch (e) { state.ready = null; /* server not reachable; allow retry */ }
       return state;
     })();
@@ -70,8 +95,8 @@ window.PAI = (() => {
           });
           const data = await res.json();
           if (!res.ok) throw new Error(data.error || "Sign-in failed.");
-          state.user = data.user;
-          onSignedIn && onSignedIn(data.user);
+          state.user = merge(data.user);
+          onSignedIn && onSignedIn(state.user);
         } catch (e) { onError && onError(e.message); }
       }
     });
@@ -104,7 +129,7 @@ window.PAI = (() => {
     return wrap;
   }
 
-  return { state, load, renderButton, logout, avatar, lc, speechLang };
+  return { state, load, renderButton, logout, avatar, lc, speechLang, merge, getLocal, setLocal, joinedOf, clearLocal };
 })();
 
 // Register the service worker so hstar can be installed on a phone.
