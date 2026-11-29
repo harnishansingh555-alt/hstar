@@ -128,11 +128,8 @@ app.use((_req, res, next) => {
   next();
 });
 app.use(express.json({ limit: "12mb" }));
-// The home page "/" is the real home page for everyone (Google needs real content there, or it reports Soft 404).
-// The login page lives at /login. Set LOGIN_FIRST=true only if you want signed-out visitors to land on the login page.
-// The home page "/" is index.html, which is the chat page. It shows a sign-in box by itself when the visitor is signed out.
-// Signed-in visitors get the chat. Signed-out visitors (and Google) get the sign-in/home page on "/" itself, with no redirect,
-// so Google always finds the real home page with the site name and icon.
+// "/" has no redirect: signed-in visitors get the chat (index.html), everyone else (and Google) gets the sign-in
+// page (login.html) on "/" itself, so Google always finds the site name and icon on the home page.
 app.get("/", (req, res) => {
   res.setHeader("Cache-Control", "no-cache");
   res.sendFile(path.join(process.cwd(), "public", readSession(req) ? "index.html" : "login.html"));
@@ -145,10 +142,18 @@ app.use("/api/v1", (req, res, next) => {
   if (req.method === "OPTIONS") return res.sendStatus(204);
   next();
 });
+// Features, help, FAQ, about, contact, privacy, terms and the profile now live inside the Settings page (/settings).
+// Old links, bookmarks and search results are sent there permanently, to the matching tab.
+const MOVED_TO_SETTINGS = { features: "features", "about-images": "features", help: "help", faq: "faq", about: "about",
+  contact: "contact", privacy: "privacy", terms: "terms", profile: "account" };
+app.get(/^\/(features|about-images|help|faq|about|contact|privacy|terms|profile)(?:\.html)?\/?$/i, (req, res) => {
+  res.redirect(301, "/settings#" + MOVED_TO_SETTINGS[req.params[0].toLowerCase()]);
+});
 app.use(express.static("public", {
-  extensions: ["html"], // /about works as well as /about.html
+  extensions: ["html"], // /settings works as well as /settings.html
   setHeaders(res, file) {
-    if (/\.(png|jpg|svg|ico|woff2?)$/.test(file)) res.setHeader("Cache-Control", "public, max-age=604800");
+    if (/favicon[^/\\]*\.(png|ico|svg)$/.test(file)) res.setHeader("Cache-Control", "no-cache"); // site icon: browsers re-check it, so a new one shows quickly
+    else if (/\.(png|jpg|svg|ico|woff2?)$/.test(file)) res.setHeader("Cache-Control", "public, max-age=604800");
     else if (/sw\.js$/.test(file) || /\.html$/.test(file)) res.setHeader("Cache-Control", "no-cache");
     else if (/\.(css|js|json)$/.test(file)) res.setHeader("Cache-Control", "no-cache"); // always check for the newest, so updates show at once
     else res.setHeader("Cache-Control", "public, max-age=600");

@@ -32,7 +32,7 @@ Double-click `start.bat`. It installs what is needed, starts the server and open
 Answers now stream in word by word. The server remembers which AI model and address work, skips a provider that just failed, and compresses pages. Run `npm install` once after unzipping (a new package, `compression`, was added).
 
 ## Pages
-index (home), chat, features, help, about, faq, contact, privacy, terms, live, plus a 404 page. The text on each page is switched with the language button.
+login (shown on `/` to signed-out visitors), index (the chat, shown on `/` to signed-in visitors), `settings.html`, api-key, image, live, plus a 404 page. `settings.html` is one page with tabs (Account, General, API key, Features, How to use, FAQ, About, Contact, Privacy policy, Terms of use). Open a tab directly with `/settings#privacy`, `/settings#terms`, and so on. Visitors who are not signed in can read every tab except Account and API key. The old addresses (`/privacy.html`, `/terms.html`, `/help.html`, `/features.html`, `/faq.html`, `/about.html`, `/contact.html`, `/profile.html`) are redirected to the matching tab. The text on each page is switched with the language button.
 
 ## Important
 Do not double-click the HTML files. Always start the server (`npm start`) and open http://localhost:3000, otherwise the chat cannot reach the AI.
@@ -72,7 +72,7 @@ If the key is wrong or missing, put a new key on the `AI_API_KEY=` line in `.env
 - To show the home page to everyone instead of the login page, set `LOGIN_FIRST=false`.
 
 ## Profile page and image API (latest update)
-- `profile.html`: name (editable), email, sign-in method, member-since date, language and light/dark theme, a summary of the API key and today's usage, sign out, and "Delete my data" (removes the saved name and API key from the server). Open it from the name in the home page or the Profile link in the chat sidebar.
+- `settings.html` (Account tab): name (editable), email, sign-in method, member-since date, sign out, and "Delete my data" (removes the saved name and API key from the server). General tab: language, color and light/dark theme. API key tab: a summary of the API key and today's usage. Open it from "Settings" in the chat sidebar menu.
 - The same free API key now covers chat and images: `POST /api/v1/chat` and `POST /api/v1/image` with `{"prompt":"..."}`. Limits per key per day: `API_DAILY_LIMIT` (default 50 chats) and `API_IMAGE_DAILY_LIMIT` (default 10 pictures). A picture can take 10 to 60 seconds. A picture that fails is not counted.
 - Profiles and API keys are saved in `DATA_DIR` (see above). The site description now says hstar also creates images and provides an API key.
 
