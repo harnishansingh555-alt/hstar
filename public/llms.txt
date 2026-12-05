@@ -1,0 +1,6 @@
+# HSTAR
+
+> HSTAR (https://hstar.chat) is a free AI assistant made by Panj Studio. It chats and talks in 140+ languages, including Punjabi and Hindi. It can answer questions, help with writing, homework and translation, create images from text, and hold live voice conversations. It works in any web browser and is free to use. Desktop and mobile apps are coming soon.
+
+## Main page
+- [HSTAR: Free AI Chat in 140+ Languages](https://hstar.chat/): sign in and start chatting
