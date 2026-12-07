@@ -136,6 +136,8 @@ app.use((req, res, next) => {
   next();
 });
 app.use(express.json({ limit: "12mb" }));
+// Android app link check (Google Play app). Edit public/well-known/assetlinks.json with the app's SHA-256 fingerprint.
+app.get("/.well-known/assetlinks.json", (req, res) => res.type("application/json").sendFile(path.join(process.cwd(), "public", "well-known", "assetlinks.json")));
 // "/" has no redirect: signed-in visitors get the chat (index.html), everyone else (and Google) gets the sign-in
 // page (login.html) on "/" itself, so Google always finds the site name and icon on the home page.
 app.get("/", (req, res) => {
