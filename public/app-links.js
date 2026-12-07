@@ -3,17 +3,19 @@
 // - Nothing is shown when the site is already open inside the HSTAR app (desktop app, Android app, installed web app).
 // To change a link, edit the quotes below. Leave one empty ("") to show "coming soon" instead.
 (function () {
-  var BASE = "https://github.com/harnishansingh555-alt/hstar-app/releases/latest/download/";
+  var BASE = "/download/";   // served by this website (server.js falls back to GitHub if the file is not uploaded yet)
   var LINKS = {
-    windows: BASE + "HSTAR-Setup.exe",
-    macArm: BASE + "HSTAR-arm64.dmg",     // Macs with M1, M2, M3, M4 chips
-    macIntel: BASE + "HSTAR-x64.dmg",     // older Macs with an Intel chip
+    windows: BASE + "windows",
+    macArm: BASE + "mac-arm",     // Macs with M1, M2, M3, M4 chips
+    macIntel: BASE + "mac-intel",     // older Macs with an Intel chip
     android: ""                           // paste the Google Play link or .apk link here when the Android app is ready
   };
 
   // ---- Already inside the app? Then show no download button at all. ----
   function insideApp() {
     try { if (window.HSTAR_APP) return true; } catch (e) {}                       // desktop app (set by the app itself)
+    try { if (/Electron\//i.test(navigator.userAgent || "")) return true; } catch (e) {} // desktop app built with Electron (Windows and Mac)
+    try { if (window.process && window.process.versions && window.process.versions.electron) return true; } catch (e) {}
     try {
       if (window.matchMedia("(display-mode: standalone)").matches ||
           window.matchMedia("(display-mode: fullscreen)").matches) return true;   // Android app and installed web app
