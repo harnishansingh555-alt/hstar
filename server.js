@@ -159,6 +159,18 @@ const MOVED_TO_SETTINGS = { features: "features", "about-images": "features", he
 app.get(/^\/(features|about-images|help|faq|about|contact|privacy|terms|profile)(?:\.html)?\/?$/i, (req, res) => {
   res.redirect(301, "/settings#" + MOVED_TO_SETTINGS[req.params[0].toLowerCase()]);
 });
+// App installers. Put the three files in the "downloads" folder next to server.js and they are served from this website:
+//   downloads/HSTAR-Setup.exe   downloads/HSTAR-arm64.dmg   downloads/HSTAR-x64.dmg
+// If a file is not in that folder yet, the visitor is sent to the GitHub release instead, so the button never breaks.
+const APP_FILES = { windows: "HSTAR-Setup.exe", "mac-arm": "HSTAR-arm64.dmg", "mac-intel": "HSTAR-x64.dmg" };
+const APP_GITHUB = "https://github.com/harnishansingh555-alt/hstar-app/releases/latest/download/";
+app.get("/download/:platform", (req, res) => {
+  const name = APP_FILES[req.params.platform];
+  if (!name) return res.status(404).sendFile(path.join(process.cwd(), "public", "404.html"));
+  const file = path.join(process.cwd(), "downloads", name);
+  if (fs.existsSync(file)) return res.download(file, name);
+  res.redirect(302, APP_GITHUB + name);
+});
 app.use(express.static("public", {
   extensions: ["html"], // /settings works as well as /settings.html
   setHeaders(res, file) {
