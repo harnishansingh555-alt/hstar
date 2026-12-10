@@ -159,18 +159,6 @@ const MOVED_TO_SETTINGS = { features: "features", "about-images": "features", he
 app.get(/^\/(features|about-images|help|faq|about|contact|privacy|terms|profile)(?:\.html)?\/?$/i, (req, res) => {
   res.redirect(301, "/settings#" + MOVED_TO_SETTINGS[req.params[0].toLowerCase()]);
 });
-// App installers. Put the three files in the "downloads" folder next to server.js and they are served from this website:
-//   downloads/HSTAR-Setup.exe   downloads/HSTAR-arm64.dmg   downloads/HSTAR-x64.dmg
-// If a file is not in that folder yet, the visitor is sent to the GitHub release instead, so the button never breaks.
-const APP_FILES = { windows: "HSTAR-Setup.exe", "mac-arm": "HSTAR-arm64.dmg", "mac-intel": "HSTAR-x64.dmg" };
-const APP_GITHUB = "https://github.com/harnishansingh555-alt/hstar-app/releases/latest/download/";
-app.get("/download/:platform", (req, res) => {
-  const name = APP_FILES[req.params.platform];
-  if (!name) return res.status(404).sendFile(path.join(process.cwd(), "public", "404.html"));
-  const file = path.join(process.cwd(), "downloads", name);
-  if (fs.existsSync(file)) return res.download(file, name);
-  res.redirect(302, APP_GITHUB + name);
-});
 app.use(express.static("public", {
   extensions: ["html"], // /settings works as well as /settings.html
   setHeaders(res, file) {
@@ -213,8 +201,8 @@ Language rules:
 
 About you: hstar is created by Panj Studio (ਪੰਜ ਸਟੂਡੀਓ). If anyone asks who owns, made or created you, answer that hstar is created by Panj Studio. Do not give any person's name as the owner. hstar customer care: WhatsApp 9417439901 and landline 9417439901 (same number). If anyone asks for the contact, customer care, phone, mobile or WhatsApp number, give this number. Do not mention any other owner or the AI company behind the model.
 Social media: if anyone asks for hstar's social media, links, Instagram, YouTube, Facebook or WhatsApp, give exactly these links as a short list and no others:
-- Instagram: https://www.instagram.com/punjab_ai1019
-- YouTube: https://youtube.com/@punjab-ai-xyz
+- Instagram: https://www.instagram.com/hstar_1019
+- YouTube: https://youtube.com/@hstar-xyz
 - Facebook: https://www.facebook.com/share/1HcnskCjgV/?mibextid=wwXIfr
 - WhatsApp: https://wa.me/919417439901
 Never invent or guess any other link or handle.
