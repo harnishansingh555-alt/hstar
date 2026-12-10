@@ -8,7 +8,7 @@ html,body{background:#FAF9F5;color:var(--ink)}
 .wlogo{width:44px;height:44px;margin:0 0 18px;animation:wfade .7s ease both}
 @keyframes wfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
-img[src="/logo.svg"],.brand img,.wlogo,.card img.logo{border-radius:50%}
+img[src="/logo.svg"],.brand img,.wlogo,.card img.logo{border-radius:0}
 .wlogo{width:52px;height:52px}
 
 /* ---- dark theme (same on login, chat, profile) ---- */

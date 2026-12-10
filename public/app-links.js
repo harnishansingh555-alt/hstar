@@ -1,13 +1,13 @@
 // HSTAR app download buttons (shown on the sign-in page).
-// - Windows and Mac visitors get download buttons. Android and iPhone show a grey "coming soon" label.
+// - Every device (Windows, Mac, Android, iPhone, iPad) shows a grey "coming soon" label for now.
 // - Nothing is shown when the site is already open inside the HSTAR app (desktop app, Android app, installed web app).
 // To change a link, edit the quotes below. Leave one empty ("") to show "coming soon" instead.
 (function () {
-  var BASE = "/download/";   // served by this website (server.js falls back to GitHub if the file is not uploaded yet)
+  var BASE = "";
   var LINKS = {
-    windows: BASE + "windows",
-    macArm: BASE + "mac-arm",     // Macs with M1, M2, M3, M4 chips
-    macIntel: BASE + "mac-intel",     // older Macs with an Intel chip
+    windows: "",
+    macArm: "",     // Macs with M1, M2, M3, M4 chips
+    macIntel: "",     // older Macs with an Intel chip
     android: ""                           // paste the Google Play link or .apk link here when the Android app is ready
   };
 
@@ -32,7 +32,7 @@
     : (/iPhone|iPad|iPod/i.test(ua) || touchMac) ? "ios"
     : /Windows/i.test(ua) ? "windows"
     : /Macintosh|Mac OS X/i.test(ua) ? "mac" : "";
-  if (!kind) return;
+  if (!kind) kind = "other";
 
   var box = document.createElement("div");
   box.style.cssText = "text-align:center;margin:20px auto 0;padding:0 20px";
@@ -68,8 +68,10 @@
   } else if (kind === "android") {
     if (LINKS.android) button("Get the Android app", LINKS.android);
     else button("Android app: coming soon");
-  } else {
+  } else if (kind === "ios") {
     button("iPhone app: coming soon");
+  } else {
+    button("App: coming soon");
   }
 
   var f = document.querySelector("footer");

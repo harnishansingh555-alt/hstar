@@ -1,6 +1,6 @@
 // hstar service worker: makes the site installable and keeps the app shell available offline.
 // Chat and sign-in requests (/api/*) always go to the network and are never cached.
-const CACHE = "hstar-v34";
+const CACHE = "hstar-v35";
 const SHELL = ["/", "/login.html", "/api-key.html", "/settings.html", "/image.html", "/live.html", "/404.html", "/settings.css", "/pages.css", "/responsive.css", "/theme.css", "/theme.js", "/theme-toggle.js", "/theme-color.js", "/pages.js", "/style.css", "/auth.js", "/langpick.js", "/langs.json", "/manifest.json", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
