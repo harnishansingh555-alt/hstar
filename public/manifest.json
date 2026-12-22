@@ -1,7 +1,7 @@
 {
   "name": "HSTAR",
   "short_name": "HSTAR",
-  "description": "Free AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Create images and get a free API key.",
+  "description": "AI assistant that chats and talks in 140+ languages, including Punjabi and Hindi. Create images and get a free API key.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
